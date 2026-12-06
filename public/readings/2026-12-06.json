@@ -1,0 +1,786 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-06",
+  "validFrom": "2026-12-06T05:00:00Z",
+  "validUntil": "2026-12-07T05:00:00Z",
+  "source": {
+    "name": "pyswisseph",
+    "version": "2.10.03",
+    "url": "https://github.com/astrorigin/pyswisseph",
+    "ephemeris": "Moshier (built into Swiss Ephemeris)",
+    "coordinates": "geocentric tropical ecliptic",
+    "timeScale": "UT"
+  },
+  "events": [
+    {
+      "id": "planet-sign-Jupiter-2026-12-01T00:00:00Z",
+      "kind": "planet-sign",
+      "subject": "Jupiter",
+      "startsAt": "2026-12-01T00:00:00Z",
+      "endsAt": "2027-01-01T00:00:00Z",
+      "fact": "Jupiter has been in tropical Leo since 2026-06-30 (geocentric zodiac).",
+      "sign": "Leo"
+    },
+    {
+      "id": "planet-sign-Mars-2026-12-01T00:00:00Z",
+      "kind": "planet-sign",
+      "subject": "Mars",
+      "startsAt": "2026-12-01T00:00:00Z",
+      "endsAt": "2027-01-01T00:00:00Z",
+      "fact": "Mars has been in tropical Virgo since 2026-11-25 (geocentric zodiac).",
+      "sign": "Virgo"
+    },
+    {
+      "id": "planet-sign-Mercury-2026-12-01T00:00:00Z",
+      "kind": "planet-sign",
+      "subject": "Mercury",
+      "startsAt": "2026-12-01T00:00:00Z",
+      "endsAt": "2026-12-06T08:33:19Z",
+      "fact": "Mercury has been in tropical Scorpio since 2026-09-30 (geocentric zodiac).",
+      "sign": "Scorpio"
+    },
+    {
+      "id": "planet-sign-Neptune-2026-12-01T00:00:00Z",
+      "kind": "planet-sign",
+      "subject": "Neptune",
+      "startsAt": "2026-12-01T00:00:00Z",
+      "endsAt": "2027-01-01T00:00:00Z",
+      "fact": "Neptune has been in tropical Aries since 2026-01-26 (geocentric zodiac).",
+      "sign": "Aries"
+    },
+    {
+      "id": "planet-sign-Pluto-2026-12-01T00:00:00Z",
+      "kind": "planet-sign",
+      "subject": "Pluto",
+      "startsAt": "2026-12-01T00:00:00Z",
+      "endsAt": "2027-01-01T00:00:00Z",
+      "fact": "Pluto has been in tropical Aquarius since 2024-11-19 (geocentric zodiac).",
+      "sign": "Aquarius"
+    },
+    {
+      "id": "planet-sign-Saturn-2026-12-01T00:00:00Z",
+      "kind": "planet-sign",
+      "subject": "Saturn",
+      "startsAt": "2026-12-01T00:00:00Z",
+      "endsAt": "2027-01-01T00:00:00Z",
+      "fact": "Saturn has been in tropical Aries since 2026-02-14 (geocentric zodiac).",
+      "sign": "Aries"
+    },
+    {
+      "id": "planet-sign-Sun-2026-12-01T00:00:00Z",
+      "kind": "planet-sign",
+      "subject": "Sun",
+      "startsAt": "2026-12-01T00:00:00Z",
+      "endsAt": "2026-12-21T20:50:14Z",
+      "fact": "Sun has been in tropical Sagittarius since 2026-11-22 (geocentric zodiac).",
+      "sign": "Sagittarius"
+    },
+    {
+      "id": "planet-sign-Uranus-2026-12-01T00:00:00Z",
+      "kind": "planet-sign",
+      "subject": "Uranus",
+      "startsAt": "2026-12-01T00:00:00Z",
+      "endsAt": "2027-01-01T00:00:00Z",
+      "fact": "Uranus has been in tropical Gemini since 2026-04-26 (geocentric zodiac).",
+      "sign": "Gemini"
+    },
+    {
+      "id": "retrograde-Neptune-2026-12-01T00:00:00Z",
+      "kind": "retrograde",
+      "subject": "Neptune",
+      "startsAt": "2026-12-01T00:00:00Z",
+      "endsAt": "2026-12-12T22:17:21Z",
+      "fact": "Neptune is in apparent retrograde motion as seen from Earth."
+    },
+    {
+      "id": "retrograde-Saturn-2026-12-01T00:00:00Z",
+      "kind": "retrograde",
+      "subject": "Saturn",
+      "startsAt": "2026-12-01T00:00:00Z",
+      "endsAt": "2026-12-10T23:31:02Z",
+      "fact": "Saturn is in apparent retrograde motion as seen from Earth."
+    },
+    {
+      "id": "retrograde-Uranus-2026-12-01T00:00:00Z",
+      "kind": "retrograde",
+      "subject": "Uranus",
+      "startsAt": "2026-12-01T00:00:00Z",
+      "endsAt": "2027-01-01T00:00:00Z",
+      "fact": "Uranus is in apparent retrograde motion as seen from Earth."
+    },
+    {
+      "id": "planet-sign-Venus-2026-12-04T08:12:43Z",
+      "kind": "planet-sign",
+      "subject": "Venus",
+      "startsAt": "2026-12-04T08:12:43Z",
+      "endsAt": "2027-01-01T00:00:00Z",
+      "fact": "Venus has been in tropical Scorpio since 2026-12-04 (geocentric zodiac).",
+      "sign": "Scorpio"
+    },
+    {
+      "id": "moon-sign-Scorpio-2026-12-05T04:35:04Z",
+      "kind": "moon-sign",
+      "subject": "Scorpio",
+      "startsAt": "2026-12-05T04:35:04Z",
+      "endsAt": "2026-12-07T15:06:34Z",
+      "fact": "The Moon is in tropical Scorpio (geocentric zodiac)."
+    },
+    {
+      "id": "planet-sign-Mercury-2026-12-06T08:33:19Z",
+      "kind": "planet-sign",
+      "subject": "Mercury",
+      "startsAt": "2026-12-06T08:33:19Z",
+      "endsAt": "2026-12-25T18:22:29Z",
+      "fact": "Mercury has been in tropical Sagittarius since 2026-12-06 (geocentric zodiac).",
+      "sign": "Sagittarius"
+    }
+  ],
+  "readings": [
+    {
+      "id": "daily-2026-12-06-planet-sign-Jupiter-2026-12-01T00:00:00Z-tech-0",
+      "eventId": "planet-sign-Jupiter-2026-12-01T00:00:00Z",
+      "tone": "tech",
+      "text": "The feature requested a victory lap before code freeze. CI is checking whether applause compiles."
+    },
+    {
+      "id": "daily-2026-12-06-planet-sign-Jupiter-2026-12-01T00:00:00Z-woo-0",
+      "eventId": "planet-sign-Jupiter-2026-12-01T00:00:00Z",
+      "tone": "woo",
+      "text": "The aura's confidence purchased naming rights to sunrise. Dawn is reviewing the sponsorship clause."
+    },
+    {
+      "id": "daily-2026-12-06-planet-sign-Jupiter-2026-12-01T00:00:00Z-zen-0",
+      "eventId": "planet-sign-Jupiter-2026-12-01T00:00:00Z",
+      "tone": "zen",
+      "text": "Jupiter in Leo expanded the fanfare. The cymbals filed for a larger break room."
+    },
+    {
+      "id": "daily-2026-12-06-planet-sign-Jupiter-2026-12-01T00:00:00Z-zen-1",
+      "eventId": "planet-sign-Jupiter-2026-12-01T00:00:00Z",
+      "tone": "zen",
+      "text": "The parade can pass without recruiting the sidewalk. A quiet bench remains fully abundant."
+    },
+    {
+      "id": "daily-2026-12-06-planet-sign-Jupiter-2026-12-01T00:00:00Z-office-0",
+      "eventId": "planet-sign-Jupiter-2026-12-01T00:00:00Z",
+      "tone": "office",
+      "text": "The executive vision requested a standing ovation. Facilities approved one chair and a polite cough."
+    },
+    {
+      "id": "daily-2026-12-06-planet-sign-Jupiter-2026-12-01T00:00:00Z-dating-0",
+      "eventId": "planet-sign-Jupiter-2026-12-01T00:00:00Z",
+      "tone": "dating",
+      "text": "The match titled one anecdote a limited series. Episode two is awaiting evidence and a modest snack."
+    },
+    {
+      "id": "daily-2026-12-06-planet-sign-Jupiter-2026-12-01T00:00:00Z-domestic-0",
+      "eventId": "planet-sign-Jupiter-2026-12-01T00:00:00Z",
+      "tone": "domestic",
+      "text": "The humble coat hook gets a brass plaque. Winter jackets await the dedication ceremony."
+    },
+    {
+      "id": "daily-2026-12-06-planet-sign-Mars-2026-12-01T00:00:00Z-tech-0",
+      "eventId": "planet-sign-Mars-2026-12-01T00:00:00Z",
+      "tone": "tech",
+      "text": "The deploy corrected every comma in the runbook. The rollback command remains misspelled."
+    },
+    {
+      "id": "daily-2026-12-06-planet-sign-Mars-2026-12-01T00:00:00Z-woo-0",
+      "eventId": "planet-sign-Mars-2026-12-01T00:00:00Z",
+      "tone": "woo",
+      "text": "The energy worker polished every chakra hinge. Awakening is delayed by one squeak with no ticket."
+    },
+    {
+      "id": "daily-2026-12-06-planet-sign-Mars-2026-12-01T00:00:00Z-zen-0",
+      "eventId": "planet-sign-Mars-2026-12-01T00:00:00Z",
+      "tone": "zen",
+      "text": "Mars in Virgo sent urgency through quality control. It returned lint-free and after closing."
+    },
+    {
+      "id": "daily-2026-12-06-planet-sign-Mars-2026-12-01T00:00:00Z-zen-1",
+      "eventId": "planet-sign-Mars-2026-12-01T00:00:00Z",
+      "tone": "zen",
+      "text": "Useful effort may finish before the checklist does. The unchecked boxes can practice independence."
+    },
+    {
+      "id": "daily-2026-12-06-planet-sign-Mars-2026-12-01T00:00:00Z-office-0",
+      "eventId": "planet-sign-Mars-2026-12-01T00:00:00Z",
+      "tone": "office",
+      "text": "Operations sharpened the procedure until it could slice the agenda. The actual task is wearing gloves."
+    },
+    {
+      "id": "daily-2026-12-06-planet-sign-Mars-2026-12-01T00:00:00Z-dating-0",
+      "eventId": "planet-sign-Mars-2026-12-01T00:00:00Z",
+      "tone": "dating",
+      "text": "The first date arrived with an itemized flirting plan. Chemistry has circled ‘miscellaneous.’"
+    },
+    {
+      "id": "daily-2026-12-06-planet-sign-Mars-2026-12-01T00:00:00Z-domestic-0",
+      "eventId": "planet-sign-Mars-2026-12-01T00:00:00Z",
+      "tone": "domestic",
+      "text": "The lint trap is cleaned with forensic precision. The dryer receives a corrective memo."
+    },
+    {
+      "id": "daily-2026-12-06-planet-sign-Mercury-2026-12-01T00:00:00Z-tech-0",
+      "eventId": "planet-sign-Mercury-2026-12-01T00:00:00Z",
+      "tone": "tech",
+      "text": "The debug channel went undercover. Even the stack trace now answers only to a code name."
+    },
+    {
+      "id": "daily-2026-12-06-planet-sign-Mercury-2026-12-01T00:00:00Z-woo-0",
+      "eventId": "planet-sign-Mercury-2026-12-01T00:00:00Z",
+      "tone": "woo",
+      "text": "The medium subpoenaed the small talk. Its hidden motive was wanting a biscuit without a spiritual debrief."
+    },
+    {
+      "id": "daily-2026-12-06-planet-sign-Mercury-2026-12-01T00:00:00Z-zen-0",
+      "eventId": "planet-sign-Mercury-2026-12-01T00:00:00Z",
+      "tone": "zen",
+      "text": "A private thought can remain unopened. Attention is not diminished by leaving the seal intact."
+    },
+    {
+      "id": "daily-2026-12-06-planet-sign-Mercury-2026-12-01T00:00:00Z-zen-1",
+      "eventId": "planet-sign-Mercury-2026-12-01T00:00:00Z",
+      "tone": "zen",
+      "text": "Mercury in Scorpio interrogated the ellipsis. It confessed to three missing dots."
+    },
+    {
+      "id": "daily-2026-12-06-planet-sign-Mercury-2026-12-01T00:00:00Z-office-0",
+      "eventId": "planet-sign-Mercury-2026-12-01T00:00:00Z",
+      "tone": "office",
+      "text": "The early briefing subpoenaed its own footnotes. One adjective has entered witness protection."
+    },
+    {
+      "id": "daily-2026-12-06-planet-sign-Mercury-2026-12-01T00:00:00Z-dating-0",
+      "eventId": "planet-sign-Mercury-2026-12-01T00:00:00Z",
+      "tone": "dating",
+      "text": "A harmless ‘sure’ was assigned three motives. The sender confirms it still means sure."
+    },
+    {
+      "id": "daily-2026-12-06-planet-sign-Mercury-2026-12-01T00:00:00Z-domestic-0",
+      "eventId": "planet-sign-Mercury-2026-12-01T00:00:00Z",
+      "tone": "domestic",
+      "text": "A cryptic note on the fridge enters evidence. The shopping list will name no accomplices."
+    },
+    {
+      "id": "daily-2026-12-06-planet-sign-Neptune-2026-12-01T00:00:00Z-tech-0",
+      "eventId": "planet-sign-Neptune-2026-12-01T00:00:00Z",
+      "tone": "tech",
+      "text": "The prototype sprinted on pure vision. Its route table lists Forward as both gateway and destination."
+    },
+    {
+      "id": "daily-2026-12-06-planet-sign-Neptune-2026-12-01T00:00:00Z-woo-0",
+      "eventId": "planet-sign-Neptune-2026-12-01T00:00:00Z",
+      "tone": "woo",
+      "text": "The vision board has begun marching. Nobody assigned the dream a destination, but the flags are excellent."
+    },
+    {
+      "id": "daily-2026-12-06-planet-sign-Neptune-2026-12-01T00:00:00Z-zen-0",
+      "eventId": "planet-sign-Neptune-2026-12-01T00:00:00Z",
+      "tone": "zen",
+      "text": "An inspired start may pause for landmarks. Wonder survives contact with a street sign."
+    },
+    {
+      "id": "daily-2026-12-06-planet-sign-Neptune-2026-12-01T00:00:00Z-zen-1",
+      "eventId": "planet-sign-Neptune-2026-12-01T00:00:00Z",
+      "tone": "zen",
+      "text": "Neptune in Aries launched the vision. The vision asked which way was forward and received a flag."
+    },
+    {
+      "id": "daily-2026-12-06-planet-sign-Neptune-2026-12-01T00:00:00Z-office-0",
+      "eventId": "planet-sign-Neptune-2026-12-01T00:00:00Z",
+      "tone": "office",
+      "text": "Management sprinted toward the vision. The vision left no forwarding department."
+    },
+    {
+      "id": "daily-2026-12-06-planet-sign-Neptune-2026-12-01T00:00:00Z-dating-0",
+      "eventId": "planet-sign-Neptune-2026-12-01T00:00:00Z",
+      "tone": "dating",
+      "text": "The romantic vision sprinted through introductions. Reality is jogging behind with the name tags."
+    },
+    {
+      "id": "daily-2026-12-06-planet-sign-Neptune-2026-12-01T00:00:00Z-domestic-0",
+      "eventId": "planet-sign-Neptune-2026-12-01T00:00:00Z",
+      "tone": "domestic",
+      "text": "A dreamy window seat begins at full speed. The radiator already occupies the vision."
+    },
+    {
+      "id": "daily-2026-12-06-planet-sign-Pluto-2026-12-01T00:00:00Z-tech-0",
+      "eventId": "planet-sign-Pluto-2026-12-01T00:00:00Z",
+      "tone": "tech",
+      "text": "The platform democratized architecture. A hidden superuser now counts the votes."
+    },
+    {
+      "id": "daily-2026-12-06-planet-sign-Pluto-2026-12-01T00:00:00Z-woo-0",
+      "eventId": "planet-sign-Pluto-2026-12-01T00:00:00Z",
+      "tone": "woo",
+      "text": "The ascension DAO distributed every vote. The ceremonial treasury still answers to one luminous wallet."
+    },
+    {
+      "id": "daily-2026-12-06-planet-sign-Pluto-2026-12-01T00:00:00Z-zen-0",
+      "eventId": "planet-sign-Pluto-2026-12-01T00:00:00Z",
+      "tone": "zen",
+      "text": "Changing the whole system can include leaving one familiar mug untouched."
+    },
+    {
+      "id": "daily-2026-12-06-planet-sign-Pluto-2026-12-01T00:00:00Z-zen-1",
+      "eventId": "planet-sign-Pluto-2026-12-01T00:00:00Z",
+      "tone": "zen",
+      "text": "Pluto in Aquarius decentralized authority. The password is now owned by a very large committee."
+    },
+    {
+      "id": "daily-2026-12-06-planet-sign-Pluto-2026-12-01T00:00:00Z-office-0",
+      "eventId": "planet-sign-Pluto-2026-12-01T00:00:00Z",
+      "tone": "office",
+      "text": "The committee flattened the hierarchy. The chair now governs from beneath the conference table."
+    },
+    {
+      "id": "daily-2026-12-06-planet-sign-Pluto-2026-12-01T00:00:00Z-dating-0",
+      "eventId": "planet-sign-Pluto-2026-12-01T00:00:00Z",
+      "tone": "dating",
+      "text": "The app declared courtship peer-governed. Its matching oracle remains unavailable for questions."
+    },
+    {
+      "id": "daily-2026-12-06-planet-sign-Pluto-2026-12-01T00:00:00Z-domestic-0",
+      "eventId": "planet-sign-Pluto-2026-12-01T00:00:00Z",
+      "tone": "domestic",
+      "text": "The residents convert the linen closet into shared resources. Pillowcases vanish democratically."
+    },
+    {
+      "id": "daily-2026-12-06-planet-sign-Saturn-2026-12-01T00:00:00Z-tech-0",
+      "eventId": "planet-sign-Saturn-2026-12-01T00:00:00Z",
+      "tone": "tech",
+      "text": "The initializer filed for immediate launch. The schema returned a notarized list of prerequisites."
+    },
+    {
+      "id": "daily-2026-12-06-planet-sign-Saturn-2026-12-01T00:00:00Z-woo-0",
+      "eventId": "planet-sign-Saturn-2026-12-01T00:00:00Z",
+      "tone": "woo",
+      "text": "The instant-initiation package includes a waiting room. Boldness may contemplate the laminated rules."
+    },
+    {
+      "id": "daily-2026-12-06-planet-sign-Saturn-2026-12-01T00:00:00Z-zen-0",
+      "eventId": "planet-sign-Saturn-2026-12-01T00:00:00Z",
+      "tone": "zen",
+      "text": "Constraint can lend courage a shape. The first move is still free to be small."
+    },
+    {
+      "id": "daily-2026-12-06-planet-sign-Saturn-2026-12-01T00:00:00Z-zen-1",
+      "eventId": "planet-sign-Saturn-2026-12-01T00:00:00Z",
+      "tone": "zen",
+      "text": "Saturn in Aries installed a turnstile at the starting line. Initiative brought exact change."
+    },
+    {
+      "id": "daily-2026-12-06-planet-sign-Saturn-2026-12-01T00:00:00Z-office-0",
+      "eventId": "planet-sign-Saturn-2026-12-01T00:00:00Z",
+      "tone": "office",
+      "text": "The fast-track initiative reached the barrier desk. Its momentum must now provide two forms of ID."
+    },
+    {
+      "id": "daily-2026-12-06-planet-sign-Saturn-2026-12-01T00:00:00Z-dating-0",
+      "eventId": "planet-sign-Saturn-2026-12-01T00:00:00Z",
+      "tone": "dating",
+      "text": "The bold invitation met a patient bouncer named Timing. Enthusiasm may enter without the entourage."
+    },
+    {
+      "id": "daily-2026-12-06-planet-sign-Saturn-2026-12-01T00:00:00Z-domestic-0",
+      "eventId": "planet-sign-Saturn-2026-12-01T00:00:00Z",
+      "tone": "domestic",
+      "text": "The urgent curtain repair pauses at the ladder permit. Sunlight remains provisionally admitted."
+    },
+    {
+      "id": "daily-2026-12-06-planet-sign-Sun-2026-12-01T00:00:00Z-tech-0",
+      "eventId": "planet-sign-Sun-2026-12-01T00:00:00Z",
+      "tone": "tech",
+      "text": "The roadmap zoomed out for perspective. The missing migration became too small to see."
+    },
+    {
+      "id": "daily-2026-12-06-planet-sign-Sun-2026-12-01T00:00:00Z-woo-0",
+      "eventId": "planet-sign-Sun-2026-12-01T00:00:00Z",
+      "tone": "woo",
+      "text": "The seeker blessed the broadest path. The tiny sign marked “cliff” was deemed limiting typography."
+    },
+    {
+      "id": "daily-2026-12-06-planet-sign-Sun-2026-12-01T00:00:00Z-zen-0",
+      "eventId": "planet-sign-Sun-2026-12-01T00:00:00Z",
+      "tone": "zen",
+      "text": "Sun in Sagittarius widened the map. Reception requested a scale and got a travel philosophy."
+    },
+    {
+      "id": "daily-2026-12-06-planet-sign-Sun-2026-12-01T00:00:00Z-zen-1",
+      "eventId": "planet-sign-Sun-2026-12-01T00:00:00Z",
+      "tone": "zen",
+      "text": "The larger meaning can travel while this ordinary minute stays home and tends the kettle."
+    },
+    {
+      "id": "daily-2026-12-06-planet-sign-Sun-2026-12-01T00:00:00Z-office-0",
+      "eventId": "planet-sign-Sun-2026-12-01T00:00:00Z",
+      "tone": "office",
+      "text": "The strategy keynote pointed beyond the map. Travel approved a laser pointer, not the destination."
+    },
+    {
+      "id": "daily-2026-12-06-planet-sign-Sun-2026-12-01T00:00:00Z-dating-0",
+      "eventId": "planet-sign-Sun-2026-12-01T00:00:00Z",
+      "tone": "dating",
+      "text": "The bio mapped love across seven time zones. The nearest café would accept one specific evening."
+    },
+    {
+      "id": "daily-2026-12-06-planet-sign-Sun-2026-12-01T00:00:00Z-domestic-0",
+      "eventId": "planet-sign-Sun-2026-12-01T00:00:00Z",
+      "tone": "domestic",
+      "text": "A voyage to change the lightbulb packs snacks. The stepladder is six feet from base camp."
+    },
+    {
+      "id": "daily-2026-12-06-planet-sign-Uranus-2026-12-01T00:00:00Z-tech-0",
+      "eventId": "planet-sign-Uranus-2026-12-01T00:00:00Z",
+      "tone": "tech",
+      "text": "The messaging SDK invented three new verbs. Every client conjugates the timeout differently."
+    },
+    {
+      "id": "daily-2026-12-06-planet-sign-Uranus-2026-12-01T00:00:00Z-woo-0",
+      "eventId": "planet-sign-Uranus-2026-12-01T00:00:00Z",
+      "tone": "woo",
+      "text": "The channeler received a new sacred alphabet mid-sentence. Translation is sold as a future attunement."
+    },
+    {
+      "id": "daily-2026-12-06-planet-sign-Uranus-2026-12-01T00:00:00Z-zen-0",
+      "eventId": "planet-sign-Uranus-2026-12-01T00:00:00Z",
+      "tone": "zen",
+      "text": "An unruly idea may pass through without becoming policy. Curiosity can stamp a day pass."
+    },
+    {
+      "id": "daily-2026-12-06-planet-sign-Uranus-2026-12-01T00:00:00Z-zen-1",
+      "eventId": "planet-sign-Uranus-2026-12-01T00:00:00Z",
+      "tone": "zen",
+      "text": "Uranus in Gemini scrambled the briefing. Every bullet point now claims to be a question."
+    },
+    {
+      "id": "daily-2026-12-06-planet-sign-Uranus-2026-12-01T00:00:00Z-office-0",
+      "eventId": "planet-sign-Uranus-2026-12-01T00:00:00Z",
+      "tone": "office",
+      "text": "The town hall changed channels during roll call. Attendance is being reconstructed from rumors."
+    },
+    {
+      "id": "daily-2026-12-06-planet-sign-Uranus-2026-12-01T00:00:00Z-dating-0",
+      "eventId": "planet-sign-Uranus-2026-12-01T00:00:00Z",
+      "tone": "dating",
+      "text": "The chat reinvented itself as an audio essay. The simple invitation has taken refuge in captions."
+    },
+    {
+      "id": "daily-2026-12-06-planet-sign-Uranus-2026-12-01T00:00:00Z-domestic-0",
+      "eventId": "planet-sign-Uranus-2026-12-01T00:00:00Z",
+      "tone": "domestic",
+      "text": "The vacuum now sends conversational alerts. Dust enjoys the extended correspondence."
+    },
+    {
+      "id": "daily-2026-12-06-retrograde-Neptune-2026-12-01T00:00:00Z-tech-0",
+      "eventId": "retrograde-Neptune-2026-12-01T00:00:00Z",
+      "tone": "tech",
+      "text": "The AI vision audit found a dream in production. Nobody can locate its acceptance criteria."
+    },
+    {
+      "id": "daily-2026-12-06-retrograde-Neptune-2026-12-01T00:00:00Z-woo-0",
+      "eventId": "retrograde-Neptune-2026-12-01T00:00:00Z",
+      "tone": "woo",
+      "text": "The retreat audited its highest ideal. Transcendence had billed room service to pure intention."
+    },
+    {
+      "id": "daily-2026-12-06-retrograde-Neptune-2026-12-01T00:00:00Z-zen-0",
+      "eventId": "retrograde-Neptune-2026-12-01T00:00:00Z",
+      "tone": "zen",
+      "text": "A belief can be reconsidered without losing its tenderness. Revision is a form of careful holding."
+    },
+    {
+      "id": "daily-2026-12-06-retrograde-Neptune-2026-12-01T00:00:00Z-zen-1",
+      "eventId": "retrograde-Neptune-2026-12-01T00:00:00Z",
+      "tone": "zen",
+      "text": "Neptune retrograde opened the dream for audit. The fog supplied receipts in invisible ink."
+    },
+    {
+      "id": "daily-2026-12-06-retrograde-Neptune-2026-12-01T00:00:00Z-office-0",
+      "eventId": "retrograde-Neptune-2026-12-01T00:00:00Z",
+      "tone": "office",
+      "text": "The purpose statement returned from review with its halo marked as an unsupported expense."
+    },
+    {
+      "id": "daily-2026-12-06-retrograde-Neptune-2026-12-01T00:00:00Z-dating-0",
+      "eventId": "retrograde-Neptune-2026-12-01T00:00:00Z",
+      "tone": "dating",
+      "text": "The crush returned from myth review. One charming habit remained after the prophecy clause was removed."
+    },
+    {
+      "id": "daily-2026-12-06-retrograde-Neptune-2026-12-01T00:00:00Z-domestic-0",
+      "eventId": "retrograde-Neptune-2026-12-01T00:00:00Z",
+      "tone": "domestic",
+      "text": "The spa-bedroom concept returns for review. A damp towel provides the clearest briefing."
+    },
+    {
+      "id": "daily-2026-12-06-retrograde-Saturn-2026-12-01T00:00:00Z-tech-0",
+      "eventId": "retrograde-Saturn-2026-12-01T00:00:00Z",
+      "tone": "tech",
+      "text": "The release gate reviewed its own ancestry. A retired checkbox still has veto power."
+    },
+    {
+      "id": "daily-2026-12-06-retrograde-Saturn-2026-12-01T00:00:00Z-woo-0",
+      "eventId": "retrograde-Saturn-2026-12-01T00:00:00Z",
+      "tone": "woo",
+      "text": "The ancient vow returned for inspection. Its sternest clause was copied from a monastery coat check."
+    },
+    {
+      "id": "daily-2026-12-06-retrograde-Saturn-2026-12-01T00:00:00Z-zen-0",
+      "eventId": "retrograde-Saturn-2026-12-01T00:00:00Z",
+      "tone": "zen",
+      "text": "An old obligation may return lighter. Time has been quietly removing unnecessary hardware."
+    },
+    {
+      "id": "daily-2026-12-06-retrograde-Saturn-2026-12-01T00:00:00Z-zen-1",
+      "eventId": "retrograde-Saturn-2026-12-01T00:00:00Z",
+      "tone": "zen",
+      "text": "Saturn retrograde reviewed the deadline. The deadline requested an extension to understand itself."
+    },
+    {
+      "id": "daily-2026-12-06-retrograde-Saturn-2026-12-01T00:00:00Z-office-0",
+      "eventId": "retrograde-Saturn-2026-12-01T00:00:00Z",
+      "tone": "office",
+      "text": "The legacy deadline came back for supervision. Its original manager is now a commemorative plaque."
+    },
+    {
+      "id": "daily-2026-12-06-retrograde-Saturn-2026-12-01T00:00:00Z-dating-0",
+      "eventId": "retrograde-Saturn-2026-12-01T00:00:00Z",
+      "tone": "dating",
+      "text": "The old relationship handbook scheduled a reread. Two sound limits survived; the curfew resigned."
+    },
+    {
+      "id": "daily-2026-12-06-retrograde-Saturn-2026-12-01T00:00:00Z-domestic-0",
+      "eventId": "retrograde-Saturn-2026-12-01T00:00:00Z",
+      "tone": "domestic",
+      "text": "The old draught checklist resurfaces. The front door submits three winters of evidence."
+    },
+    {
+      "id": "daily-2026-12-06-retrograde-Uranus-2026-12-01T00:00:00Z-tech-0",
+      "eventId": "retrograde-Uranus-2026-12-01T00:00:00Z",
+      "tone": "tech",
+      "text": "The disruption engine reconsidered novelty. Its boldest proposal is a stable interface."
+    },
+    {
+      "id": "daily-2026-12-06-retrograde-Uranus-2026-12-01T00:00:00Z-woo-0",
+      "eventId": "retrograde-Uranus-2026-12-01T00:00:00Z",
+      "tone": "woo",
+      "text": "The rebel aura looked inward and found a routine. It performs spontaneity every Tuesday at seven."
+    },
+    {
+      "id": "daily-2026-12-06-retrograde-Uranus-2026-12-01T00:00:00Z-zen-0",
+      "eventId": "retrograde-Uranus-2026-12-01T00:00:00Z",
+      "tone": "zen",
+      "text": "A former disruption may settle into usable knowledge. Not every spark needs a sequel."
+    },
+    {
+      "id": "daily-2026-12-06-retrograde-Uranus-2026-12-01T00:00:00Z-zen-1",
+      "eventId": "retrograde-Uranus-2026-12-01T00:00:00Z",
+      "tone": "zen",
+      "text": "Uranus retrograde brought the rebellion indoors. It reorganized one drawer and declared a ceasefire."
+    },
+    {
+      "id": "daily-2026-12-06-retrograde-Uranus-2026-12-01T00:00:00Z-office-0",
+      "eventId": "retrograde-Uranus-2026-12-01T00:00:00Z",
+      "tone": "office",
+      "text": "The transformation office audited its wild side. Rebellion was found alphabetizing the policy shelf."
+    },
+    {
+      "id": "daily-2026-12-06-retrograde-Uranus-2026-12-01T00:00:00Z-dating-0",
+      "eventId": "retrograde-Uranus-2026-12-01T00:00:00Z",
+      "tone": "dating",
+      "text": "Romantic disruption paused for inventory. The most novel item is a plan both people actually chose."
+    },
+    {
+      "id": "daily-2026-12-06-retrograde-Uranus-2026-12-01T00:00:00Z-domestic-0",
+      "eventId": "retrograde-Uranus-2026-12-01T00:00:00Z",
+      "tone": "domestic",
+      "text": "The self-sorting hamper reconsiders innovation. Socks welcome the familiar confusion."
+    },
+    {
+      "id": "daily-2026-12-06-planet-sign-Venus-2026-12-04T08:12:43Z-tech-0",
+      "eventId": "planet-sign-Venus-2026-12-04T08:12:43Z",
+      "tone": "tech",
+      "text": "The API formed an exclusive bond with one client. The auth docs call it strategic privacy."
+    },
+    {
+      "id": "daily-2026-12-06-planet-sign-Venus-2026-12-04T08:12:43Z-woo-0",
+      "eventId": "planet-sign-Venus-2026-12-04T08:12:43Z",
+      "tone": "woo",
+      "text": "The intimacy ritual offers bottomless depth. Terms surface only after the non-disclosure incense."
+    },
+    {
+      "id": "daily-2026-12-06-planet-sign-Venus-2026-12-04T08:12:43Z-zen-0",
+      "eventId": "planet-sign-Venus-2026-12-04T08:12:43Z",
+      "tone": "zen",
+      "text": "Closeness can deepen without closing the fist. Trust grows poorly under protective glass."
+    },
+    {
+      "id": "daily-2026-12-06-planet-sign-Venus-2026-12-04T08:12:43Z-zen-1",
+      "eventId": "planet-sign-Venus-2026-12-04T08:12:43Z",
+      "tone": "zen",
+      "text": "Venus in Scorpio marked the snacks confidential. Intimacy still found them behind the flour."
+    },
+    {
+      "id": "daily-2026-12-06-planet-sign-Venus-2026-12-04T08:12:43Z-office-0",
+      "eventId": "planet-sign-Venus-2026-12-04T08:12:43Z",
+      "tone": "office",
+      "text": "The partnership committee requested full disclosure. The snack budget remains above its clearance level."
+    },
+    {
+      "id": "daily-2026-12-06-planet-sign-Venus-2026-12-04T08:12:43Z-dating-0",
+      "eventId": "planet-sign-Venus-2026-12-04T08:12:43Z",
+      "tone": "dating",
+      "text": "The compliment requested a nondisclosure agreement. Sincerity signed; the mystery budget did not."
+    },
+    {
+      "id": "daily-2026-12-06-planet-sign-Venus-2026-12-04T08:12:43Z-domestic-0",
+      "eventId": "planet-sign-Venus-2026-12-04T08:12:43Z",
+      "tone": "domestic",
+      "text": "The favorite recipe is shared under strict kitchen confidence. The sauce keeps its secrets."
+    },
+    {
+      "id": "daily-2026-12-06-moon-sign-Scorpio-2026-12-05T04:35:04Z-tech-0",
+      "eventId": "moon-sign-Scorpio-2026-12-05T04:35:04Z",
+      "tone": "tech",
+      "text": "The status page felt something profound. It posted a black square and withheld the incident ID."
+    },
+    {
+      "id": "daily-2026-12-06-moon-sign-Scorpio-2026-12-05T04:35:04Z-woo-0",
+      "eventId": "moon-sign-Scorpio-2026-12-05T04:35:04Z",
+      "tone": "woo",
+      "text": "The emotional oracle suspects the salt shaker knows too much. Dinner now proceeds under lunar confidentiality."
+    },
+    {
+      "id": "daily-2026-12-06-moon-sign-Scorpio-2026-12-05T04:35:04Z-zen-0",
+      "eventId": "moon-sign-Scorpio-2026-12-05T04:35:04Z",
+      "tone": "zen",
+      "text": "A strong feeling may have depth without issuing a diving requirement."
+    },
+    {
+      "id": "daily-2026-12-06-moon-sign-Scorpio-2026-12-05T04:35:04Z-zen-1",
+      "eventId": "moon-sign-Scorpio-2026-12-05T04:35:04Z",
+      "tone": "zen",
+      "text": "Moon in Scorpio heard subtext in the kettle. The kettle maintained it was only boiling."
+    },
+    {
+      "id": "daily-2026-12-06-moon-sign-Scorpio-2026-12-05T04:35:04Z-office-0",
+      "eventId": "moon-sign-Scorpio-2026-12-05T04:35:04Z",
+      "tone": "office",
+      "text": "The staff pulse survey stared back at management. Results are being discussed behind a softer closed door."
+    },
+    {
+      "id": "daily-2026-12-06-moon-sign-Scorpio-2026-12-05T04:35:04Z-dating-0",
+      "eventId": "moon-sign-Scorpio-2026-12-05T04:35:04Z",
+      "tone": "dating",
+      "text": "A neutral ‘goodnight’ acquired an underground annex. Morning will be issued a simpler floor plan."
+    },
+    {
+      "id": "daily-2026-12-06-moon-sign-Scorpio-2026-12-05T04:35:04Z-domestic-0",
+      "eventId": "moon-sign-Scorpio-2026-12-05T04:35:04Z",
+      "tone": "domestic",
+      "text": "One closed cupboard changes the atmosphere. The clean plates decline to speculate."
+    },
+    {
+      "id": "daily-2026-12-06-planet-sign-Mercury-2026-12-06T08:33:19Z-tech-0",
+      "eventId": "planet-sign-Mercury-2026-12-06T08:33:19Z",
+      "tone": "tech",
+      "text": "The new SDK announced support for everything. Its compatibility matrix says TBD in cheerful capitals."
+    },
+    {
+      "id": "daily-2026-12-06-planet-sign-Mercury-2026-12-06T08:33:19Z-woo-0",
+      "eventId": "planet-sign-Mercury-2026-12-06T08:33:19Z",
+      "tone": "woo",
+      "text": "The truth pilgrim opened every window and shouted the teaching. Nuance is gathering its papers outside."
+    },
+    {
+      "id": "daily-2026-12-06-planet-sign-Mercury-2026-12-06T08:33:19Z-zen-0",
+      "eventId": "planet-sign-Mercury-2026-12-06T08:33:19Z",
+      "tone": "zen",
+      "text": "Honesty can travel with humility. The truth has room for a small carry-on marked “perhaps.”"
+    },
+    {
+      "id": "daily-2026-12-06-planet-sign-Mercury-2026-12-06T08:33:19Z-zen-1",
+      "eventId": "planet-sign-Mercury-2026-12-06T08:33:19Z",
+      "tone": "zen",
+      "text": "Mercury in Sagittarius broadcast the big idea. The caveat arrived by slower postal service."
+    },
+    {
+      "id": "daily-2026-12-06-planet-sign-Mercury-2026-12-06T08:33:19Z-office-0",
+      "eventId": "planet-sign-Mercury-2026-12-06T08:33:19Z",
+      "tone": "office",
+      "text": "The briefing announced the whole truth at full volume. Three caveats are chasing it down the corridor."
+    },
+    {
+      "id": "daily-2026-12-06-planet-sign-Mercury-2026-12-06T08:33:19Z-dating-0",
+      "eventId": "planet-sign-Mercury-2026-12-06T08:33:19Z",
+      "tone": "dating",
+      "text": "The honest opener crossed three conversational borders. Nuance is still arguing with customs."
+    },
+    {
+      "id": "daily-2026-12-06-planet-sign-Mercury-2026-12-06T08:33:19Z-domestic-0",
+      "eventId": "planet-sign-Mercury-2026-12-06T08:33:19Z",
+      "tone": "domestic",
+      "text": "The household announcement covers every room at once. Nobody learns where the spare bulbs are."
+    }
+  ],
+  "explanations": [
+    {
+      "eventId": "planet-sign-Jupiter-2026-12-01T00:00:00Z",
+      "text": "Astronomically, this records Jupiter's tropical zodiac position; astrology treats it as symbolism, not a physical cause. Jupiter represents growth and meaning, while Leo adds creative confidence, generosity, visibility, and the possibility of excess—the celestial clerk has approved a larger stage, not a guaranteed ovation."
+    },
+    {
+      "eventId": "planet-sign-Mars-2026-12-01T00:00:00Z",
+      "text": "The calculated position is an astronomical fact; its interpretation belongs to astrology. Mars traditionally symbolizes drive and assertion, while Virgo directs that force toward craft, analysis, repair, and exacting improvement, so the symbolic work order favors useful precision without promising any outcome."
+    },
+    {
+      "eventId": "planet-sign-Mercury-2026-12-01T00:00:00Z",
+      "text": "Until 08:33:19 UTC, the astronomical record places Mercury in tropical Scorpio; the rest is astrological symbolism. Mercury governs communication and thought in that tradition, while Scorpio adds probing inquiry, guarded speech, and attention to motives—the inquiry window closes when this interval ends."
+    },
+    {
+      "eventId": "planet-sign-Neptune-2026-12-01T00:00:00Z",
+      "text": "Astronomy supplies Neptune's tropical position; modern astrology supplies the interpretive paperwork. Neptune symbolizes ideals, imagination, and blurred boundaries, while Aries contributes initiative and urgency, combining vision with pioneering action and possible fervor rather than describing a measurable influence."
+    },
+    {
+      "eventId": "planet-sign-Pluto-2026-12-01T00:00:00Z",
+      "text": "Pluto's calculated zodiac position is astronomical; this meaning comes from modern astrology, not physics. Pluto symbolizes deep transformation and power, while Aquarius emphasizes groups, systems, technology, and reform, placing collective structures and their hidden authority on the symbolic review docket."
+    },
+    {
+      "eventId": "planet-sign-Saturn-2026-12-01T00:00:00Z",
+      "text": "The ephemeris establishes Saturn's tropical position; astrology interprets it symbolically rather than causally. Saturn represents limits, duty, and durable structure, while Aries presses to initiate and act, creating the traditional tension between restraint and a prompt start—the permit desk remains open."
+    },
+    {
+      "eventId": "planet-sign-Sun-2026-12-01T00:00:00Z",
+      "text": "Astronomically, this is the Sun's tropical zodiac placement; astrology adds a symbolic reading. The Sun signifies purpose and visibility, while Sagittarius contributes exploration, candor, belief, and the broad view, so the filing category is confident meaning-making, not a forecast or physical effect."
+    },
+    {
+      "eventId": "planet-sign-Uranus-2026-12-01T00:00:00Z",
+      "text": "The position itself is an astronomical calculation; modern astrology treats it as metaphorical correspondence. Uranus symbolizes disruption, invention, and freedom, while Gemini concerns language, information, and exchange, putting changing communication systems on the symbolic amendment sheet."
+    },
+    {
+      "eventId": "retrograde-Neptune-2026-12-01T00:00:00Z",
+      "text": "Astronomically, retrograde is apparent backward motion as viewed from Earth, not Neptune reversing course. Astrologically, retrograde turns Neptune's themes of faith, ideals, imagination, and disillusionment toward review, so the symbolic fog report is being reconsidered rather than made scientifically causal."
+    },
+    {
+      "eventId": "retrograde-Saturn-2026-12-01T00:00:00Z",
+      "text": "The fact is Saturn's apparent backward motion from Earth's viewpoint; the review theme belongs to astrology. Saturn symbolizes boundaries, responsibility, and long-term plans, and retrograde traditionally redirects that work inward for slowing down, consolidation, and a patient audit of existing structures."
+    },
+    {
+      "eventId": "retrograde-Uranus-2026-12-01T00:00:00Z",
+      "text": "Astronomically, Uranus only appears to move backward from Earth; astrology assigns the symbolism. Uranus represents freedom, innovation, and disruption, while retrograde frames those themes as an internal reexamination of what truly needs changing—the revision request is metaphorical, not mechanical."
+    },
+    {
+      "eventId": "planet-sign-Venus-2026-12-04T08:12:43Z",
+      "text": "Venus's tropical position is an astronomical calculation; astrology provides this noncausal interpretation. Venus symbolizes connection, pleasure, aesthetics, and values, while Scorpio adds depth, privacy, intensity, and emotional honesty, sending surface-level terms back for a more thorough symbolic review."
+    },
+    {
+      "eventId": "moon-sign-Scorpio-2026-12-05T04:35:04Z",
+      "text": "The Moon's tropical position is astronomical; the emotional language comes from astrological tradition. The Moon symbolizes needs, habits, and feeling, while Scorpio adds privacy, intensity, and sensitivity to what lies beneath appearances—a temporary symbolic filing category, not a diagnosis."
+    },
+    {
+      "eventId": "planet-sign-Mercury-2026-12-06T08:33:19Z",
+      "text": "From 08:33:19 UTC, the astronomical record places Mercury in tropical Sagittarius; astrology supplies the symbolism. Mercury represents speech and thought, while Sagittarius favors candor, exploration, belief, and the wide view, shifting the interpretive desk from investigation toward broad conclusions without predicting results."
+    }
+  ]
+}
