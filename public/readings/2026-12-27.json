@@ -1,0 +1,849 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-27",
+  "validFrom": "2026-12-27T05:00:00Z",
+  "validUntil": "2026-12-28T05:00:00Z",
+  "source": {
+    "name": "pyswisseph",
+    "version": "2.10.03",
+    "url": "https://github.com/astrorigin/pyswisseph",
+    "ephemeris": "Moshier (built into Swiss Ephemeris)",
+    "coordinates": "geocentric tropical ecliptic",
+    "timeScale": "UT"
+  },
+  "events": [
+    {
+      "id": "planet-sign-Jupiter-2026-12-01T00:00:00Z",
+      "kind": "planet-sign",
+      "subject": "Jupiter",
+      "startsAt": "2026-12-01T00:00:00Z",
+      "endsAt": "2027-01-01T00:00:00Z",
+      "fact": "Jupiter has been in tropical Leo since 2026-06-30 (geocentric zodiac).",
+      "sign": "Leo"
+    },
+    {
+      "id": "planet-sign-Mars-2026-12-01T00:00:00Z",
+      "kind": "planet-sign",
+      "subject": "Mars",
+      "startsAt": "2026-12-01T00:00:00Z",
+      "endsAt": "2027-01-01T00:00:00Z",
+      "fact": "Mars has been in tropical Virgo since 2026-11-25 (geocentric zodiac).",
+      "sign": "Virgo"
+    },
+    {
+      "id": "planet-sign-Neptune-2026-12-01T00:00:00Z",
+      "kind": "planet-sign",
+      "subject": "Neptune",
+      "startsAt": "2026-12-01T00:00:00Z",
+      "endsAt": "2027-01-01T00:00:00Z",
+      "fact": "Neptune has been in tropical Aries since 2026-01-26 (geocentric zodiac).",
+      "sign": "Aries"
+    },
+    {
+      "id": "planet-sign-Pluto-2026-12-01T00:00:00Z",
+      "kind": "planet-sign",
+      "subject": "Pluto",
+      "startsAt": "2026-12-01T00:00:00Z",
+      "endsAt": "2027-01-01T00:00:00Z",
+      "fact": "Pluto has been in tropical Aquarius since 2024-11-19 (geocentric zodiac).",
+      "sign": "Aquarius"
+    },
+    {
+      "id": "planet-sign-Saturn-2026-12-01T00:00:00Z",
+      "kind": "planet-sign",
+      "subject": "Saturn",
+      "startsAt": "2026-12-01T00:00:00Z",
+      "endsAt": "2027-01-01T00:00:00Z",
+      "fact": "Saturn has been in tropical Aries since 2026-02-14 (geocentric zodiac).",
+      "sign": "Aries"
+    },
+    {
+      "id": "planet-sign-Uranus-2026-12-01T00:00:00Z",
+      "kind": "planet-sign",
+      "subject": "Uranus",
+      "startsAt": "2026-12-01T00:00:00Z",
+      "endsAt": "2027-01-01T00:00:00Z",
+      "fact": "Uranus has been in tropical Gemini since 2026-04-26 (geocentric zodiac).",
+      "sign": "Gemini"
+    },
+    {
+      "id": "retrograde-Uranus-2026-12-01T00:00:00Z",
+      "kind": "retrograde",
+      "subject": "Uranus",
+      "startsAt": "2026-12-01T00:00:00Z",
+      "endsAt": "2027-01-01T00:00:00Z",
+      "fact": "Uranus is in apparent retrograde motion as seen from Earth."
+    },
+    {
+      "id": "planet-sign-Venus-2026-12-04T08:12:43Z",
+      "kind": "planet-sign",
+      "subject": "Venus",
+      "startsAt": "2026-12-04T08:12:43Z",
+      "endsAt": "2027-01-01T00:00:00Z",
+      "fact": "Venus has been in tropical Scorpio since 2026-12-04 (geocentric zodiac).",
+      "sign": "Scorpio"
+    },
+    {
+      "id": "retrograde-Jupiter-2026-12-13T00:56:36Z",
+      "kind": "retrograde",
+      "subject": "Jupiter",
+      "startsAt": "2026-12-13T00:56:36Z",
+      "endsAt": "2027-01-01T00:00:00Z",
+      "fact": "Jupiter is in apparent retrograde motion as seen from Earth."
+    },
+    {
+      "id": "planet-sign-Sun-2026-12-21T20:50:14Z",
+      "kind": "planet-sign",
+      "subject": "Sun",
+      "startsAt": "2026-12-21T20:50:14Z",
+      "endsAt": "2027-01-01T00:00:00Z",
+      "fact": "Sun has been in tropical Capricorn since 2026-12-21 (geocentric zodiac).",
+      "sign": "Capricorn"
+    },
+    {
+      "id": "planet-sign-Mercury-2026-12-25T18:22:29Z",
+      "kind": "planet-sign",
+      "subject": "Mercury",
+      "startsAt": "2026-12-25T18:22:29Z",
+      "endsAt": "2027-01-01T00:00:00Z",
+      "fact": "Mercury has been in tropical Capricorn since 2026-12-25 (geocentric zodiac).",
+      "sign": "Capricorn"
+    },
+    {
+      "id": "moon-sign-Leo-2026-12-25T21:12:17Z",
+      "kind": "moon-sign",
+      "subject": "Leo",
+      "startsAt": "2026-12-25T21:12:17Z",
+      "endsAt": "2026-12-27T22:12:51Z",
+      "fact": "The Moon is in tropical Leo (geocentric zodiac)."
+    },
+    {
+      "id": "conjunction-Jupiter-Moon-2026-12-27T11:39:52Z",
+      "kind": "conjunction",
+      "subject": "Jupiter conjunct Moon",
+      "startsAt": "2026-12-27T11:39:52Z",
+      "endsAt": "2026-12-27T21:39:04Z",
+      "fact": "The geocentric tropical ecliptic longitudes of Jupiter and Moon differ by at most 3 degrees.",
+      "bodies": [
+        "Jupiter",
+        "Moon"
+      ],
+      "orbDegrees": 3
+    },
+    {
+      "id": "conjunction-Sun-Mercury-2026-12-27T11:54:56Z",
+      "kind": "conjunction",
+      "subject": "Sun conjunct Mercury",
+      "startsAt": "2026-12-27T11:54:56Z",
+      "endsAt": "2026-12-28T05:00:00Z",
+      "fact": "The geocentric tropical ecliptic longitudes of Sun and Mercury differ by at most 3 degrees.",
+      "bodies": [
+        "Sun",
+        "Mercury"
+      ],
+      "orbDegrees": 3
+    },
+    {
+      "id": "moon-sign-Virgo-2026-12-27T22:12:51Z",
+      "kind": "moon-sign",
+      "subject": "Virgo",
+      "startsAt": "2026-12-27T22:12:51Z",
+      "endsAt": "2026-12-30T02:26:40Z",
+      "fact": "The Moon is in tropical Virgo (geocentric zodiac)."
+    }
+  ],
+  "readings": [
+    {
+      "id": "daily-2026-12-27-planet-sign-Jupiter-2026-12-01T00:00:00Z-tech-0",
+      "eventId": "planet-sign-Jupiter-2026-12-01T00:00:00Z",
+      "tone": "tech",
+      "text": "The open source maintainer accepts no payment. He does ask that you stand when the program loads."
+    },
+    {
+      "id": "daily-2026-12-27-planet-sign-Jupiter-2026-12-01T00:00:00Z-woo-0",
+      "eventId": "planet-sign-Jupiter-2026-12-01T00:00:00Z",
+      "tone": "woo",
+      "text": "The guru is showering us with free rose petals. Wave up at the helicopter."
+    },
+    {
+      "id": "daily-2026-12-27-planet-sign-Jupiter-2026-12-01T00:00:00Z-zen-0",
+      "eventId": "planet-sign-Jupiter-2026-12-01T00:00:00Z",
+      "tone": "zen",
+      "text": "If buying the band a round makes you want to sing, pick something they know."
+    },
+    {
+      "id": "daily-2026-12-27-planet-sign-Jupiter-2026-12-01T00:00:00Z-zen-1",
+      "eventId": "planet-sign-Jupiter-2026-12-01T00:00:00Z",
+      "tone": "zen",
+      "text": "The donor’s name takes up half the new swimming pool. I’m learning to float in the O."
+    },
+    {
+      "id": "daily-2026-12-27-planet-sign-Jupiter-2026-12-01T00:00:00Z-office-0",
+      "eventId": "planet-sign-Jupiter-2026-12-01T00:00:00Z",
+      "tone": "office",
+      "text": "The director insists on handing out the bonuses in person. Payroll is getting quotes for a drumroll."
+    },
+    {
+      "id": "daily-2026-12-27-planet-sign-Jupiter-2026-12-01T00:00:00Z-dating-0",
+      "eventId": "planet-sign-Jupiter-2026-12-01T00:00:00Z",
+      "tone": "dating",
+      "text": "My date sent roses to my office. The florist had to make a second trip with his business cards."
+    },
+    {
+      "id": "daily-2026-12-27-planet-sign-Jupiter-2026-12-01T00:00:00Z-domestic-0",
+      "eventId": "planet-sign-Jupiter-2026-12-01T00:00:00Z",
+      "tone": "domestic",
+      "text": "I made breakfast in bed for everyone. Please use the syrup to cast your vote for Pancake King."
+    },
+    {
+      "id": "daily-2026-12-27-planet-sign-Mars-2026-12-01T00:00:00Z-tech-0",
+      "eventId": "planet-sign-Mars-2026-12-01T00:00:00Z",
+      "tone": "tech",
+      "text": "It took three sprints to get the little paper plane to face the way the email was going."
+    },
+    {
+      "id": "daily-2026-12-27-planet-sign-Mars-2026-12-01T00:00:00Z-woo-0",
+      "eventId": "planet-sign-Mars-2026-12-01T00:00:00Z",
+      "tone": "woo",
+      "text": "Someone used a lowercase U in Universe. The affirmation coach is steaming open 400 envelopes."
+    },
+    {
+      "id": "daily-2026-12-27-planet-sign-Mars-2026-12-01T00:00:00Z-zen-0",
+      "eventId": "planet-sign-Mars-2026-12-01T00:00:00Z",
+      "tone": "zen",
+      "text": "Go ahead and straighten the crooked picture. You can put the ladder away before you start on the horizon."
+    },
+    {
+      "id": "daily-2026-12-27-planet-sign-Mars-2026-12-01T00:00:00Z-zen-1",
+      "eventId": "planet-sign-Mars-2026-12-01T00:00:00Z",
+      "tone": "zen",
+      "text": "I chased a speck of dust around the lens for ten minutes. It’s a very lively little planet."
+    },
+    {
+      "id": "daily-2026-12-27-planet-sign-Mars-2026-12-01T00:00:00Z-office-0",
+      "eventId": "planet-sign-Mars-2026-12-01T00:00:00Z",
+      "tone": "office",
+      "text": "The auditors found a penny under the copier. Two are still here trying to establish whose budget it fell out of."
+    },
+    {
+      "id": "daily-2026-12-27-planet-sign-Mars-2026-12-01T00:00:00Z-dating-0",
+      "eventId": "planet-sign-Mars-2026-12-01T00:00:00Z",
+      "tone": "dating",
+      "text": "He spent half our picnic carving a heart in a peach and the other half evening up the lobes."
+    },
+    {
+      "id": "daily-2026-12-27-planet-sign-Mars-2026-12-01T00:00:00Z-domestic-0",
+      "eventId": "planet-sign-Mars-2026-12-01T00:00:00Z",
+      "tone": "domestic",
+      "text": "Forty minutes with tweezers and I got that bit of red thread out of the rug. It was the tulip’s stem."
+    },
+    {
+      "id": "daily-2026-12-27-planet-sign-Neptune-2026-12-01T00:00:00Z-tech-0",
+      "eventId": "planet-sign-Neptune-2026-12-01T00:00:00Z",
+      "tone": "tech",
+      "text": "Our dream is to put a tutor in every pocket. We’ve begun by enrolling the chatbot in algebra."
+    },
+    {
+      "id": "daily-2026-12-27-planet-sign-Neptune-2026-12-01T00:00:00Z-woo-0",
+      "eventId": "planet-sign-Neptune-2026-12-01T00:00:00Z",
+      "tone": "woo",
+      "text": "Halfway through a vision, the mystic put down a deposit on whatever that building was."
+    },
+    {
+      "id": "daily-2026-12-27-planet-sign-Neptune-2026-12-01T00:00:00Z-zen-0",
+      "eventId": "planet-sign-Neptune-2026-12-01T00:00:00Z",
+      "tone": "zen",
+      "text": "Halfway through digging the moat I realized I had only a hazy idea of the castle."
+    },
+    {
+      "id": "daily-2026-12-27-planet-sign-Neptune-2026-12-01T00:00:00Z-zen-1",
+      "eventId": "planet-sign-Neptune-2026-12-01T00:00:00Z",
+      "tone": "zen",
+      "text": "Start the novel with a knock at the door. That gives you a whole paragraph to decide who’s there."
+    },
+    {
+      "id": "daily-2026-12-27-planet-sign-Neptune-2026-12-01T00:00:00Z-office-0",
+      "eventId": "planet-sign-Neptune-2026-12-01T00:00:00Z",
+      "tone": "office",
+      "text": "We broke ground on the Centre of Excellence this morning. The architects would love a hint."
+    },
+    {
+      "id": "daily-2026-12-27-planet-sign-Neptune-2026-12-01T00:00:00Z-dating-0",
+      "eventId": "planet-sign-Neptune-2026-12-01T00:00:00Z",
+      "tone": "dating",
+      "text": "We matched over a shared love of adventure. I’m at the airport and he’s looking for the dice."
+    },
+    {
+      "id": "daily-2026-12-27-planet-sign-Neptune-2026-12-01T00:00:00Z-domestic-0",
+      "eventId": "planet-sign-Neptune-2026-12-01T00:00:00Z",
+      "tone": "domestic",
+      "text": "I promised the house would smell like a French bakery by dawn. Is there a quiet way to grind wheat?"
+    },
+    {
+      "id": "daily-2026-12-27-planet-sign-Pluto-2026-12-01T00:00:00Z-tech-0",
+      "eventId": "planet-sign-Pluto-2026-12-01T00:00:00Z",
+      "tone": "tech",
+      "text": "Our neighborhood wiki has 600 volunteer editors. One florist has locked the article on hay fever."
+    },
+    {
+      "id": "daily-2026-12-27-planet-sign-Pluto-2026-12-01T00:00:00Z-woo-0",
+      "eventId": "planet-sign-Pluto-2026-12-01T00:00:00Z",
+      "tone": "woo",
+      "text": "Power in the sound bath collective changes hands with the mallet."
+    },
+    {
+      "id": "daily-2026-12-27-planet-sign-Pluto-2026-12-01T00:00:00Z-zen-0",
+      "eventId": "planet-sign-Pluto-2026-12-01T00:00:00Z",
+      "tone": "zen",
+      "text": "Our choir runs by consensus until somebody needs to breathe."
+    },
+    {
+      "id": "daily-2026-12-27-planet-sign-Pluto-2026-12-01T00:00:00Z-zen-1",
+      "eventId": "planet-sign-Pluto-2026-12-01T00:00:00Z",
+      "tone": "zen",
+      "text": "Pass the binoculars around. It’s amazing how many different birds turn out to be the point of the outing."
+    },
+    {
+      "id": "daily-2026-12-27-planet-sign-Pluto-2026-12-01T00:00:00Z-office-0",
+      "eventId": "planet-sign-Pluto-2026-12-01T00:00:00Z",
+      "tone": "office",
+      "text": "We drew the org chart as a circle. The boss had it printed on a swivel so he could stay on top."
+    },
+    {
+      "id": "daily-2026-12-27-planet-sign-Pluto-2026-12-01T00:00:00Z-dating-0",
+      "eventId": "planet-sign-Pluto-2026-12-01T00:00:00Z",
+      "tone": "dating",
+      "text": "Our singles hiking group votes on every route. The couple out front met three miles ago and we’re going to his place."
+    },
+    {
+      "id": "daily-2026-12-27-planet-sign-Pluto-2026-12-01T00:00:00Z-domestic-0",
+      "eventId": "planet-sign-Pluto-2026-12-01T00:00:00Z",
+      "tone": "domestic",
+      "text": "We take turns choosing the movie. My sister controls the subtitles and has been learning Dutch."
+    },
+    {
+      "id": "daily-2026-12-27-planet-sign-Saturn-2026-12-01T00:00:00Z-tech-0",
+      "eventId": "planet-sign-Saturn-2026-12-01T00:00:00Z",
+      "tone": "tech",
+      "text": "I built a bot to buy concert tickets in a millisecond. It’s been selecting all the buses since Tuesday."
+    },
+    {
+      "id": "daily-2026-12-27-planet-sign-Saturn-2026-12-01T00:00:00Z-woo-0",
+      "eventId": "planet-sign-Saturn-2026-12-01T00:00:00Z",
+      "tone": "woo",
+      "text": "Our new breathwork studio opened with a giant inflatable lotus. That took the whole room."
+    },
+    {
+      "id": "daily-2026-12-27-planet-sign-Saturn-2026-12-01T00:00:00Z-zen-0",
+      "eventId": "planet-sign-Saturn-2026-12-01T00:00:00Z",
+      "tone": "zen",
+      "text": "My first attempt at a grand entrance taught me a great deal about revolving doors."
+    },
+    {
+      "id": "daily-2026-12-27-planet-sign-Saturn-2026-12-01T00:00:00Z-zen-1",
+      "eventId": "planet-sign-Saturn-2026-12-01T00:00:00Z",
+      "tone": "zen",
+      "text": "The first day of trumpet lessons can end as soon as a sound comes out. The neighborhood will understand."
+    },
+    {
+      "id": "daily-2026-12-27-planet-sign-Saturn-2026-12-01T00:00:00Z-office-0",
+      "eventId": "planet-sign-Saturn-2026-12-01T00:00:00Z",
+      "tone": "office",
+      "text": "On her first day the new director knocked two offices into one and discovered a load-bearing filing cabinet."
+    },
+    {
+      "id": "daily-2026-12-27-planet-sign-Saturn-2026-12-01T00:00:00Z-dating-0",
+      "eventId": "planet-sign-Saturn-2026-12-01T00:00:00Z",
+      "tone": "dating",
+      "text": "I made the first move at the skating rink. Turns out I can only flirt along the rail."
+    },
+    {
+      "id": "daily-2026-12-27-planet-sign-Saturn-2026-12-01T00:00:00Z-domestic-0",
+      "eventId": "planet-sign-Saturn-2026-12-01T00:00:00Z",
+      "tone": "domestic",
+      "text": "I ripped the old toilet seat off in one heroic pull. The new one is round and we are an oval household."
+    },
+    {
+      "id": "daily-2026-12-27-planet-sign-Uranus-2026-12-01T00:00:00Z-tech-0",
+      "eventId": "planet-sign-Uranus-2026-12-01T00:00:00Z",
+      "tone": "tech",
+      "text": "The team moved our entire code review into a multiplayer game. A flaming arrow means I missed a comma."
+    },
+    {
+      "id": "daily-2026-12-27-planet-sign-Uranus-2026-12-01T00:00:00Z-woo-0",
+      "eventId": "planet-sign-Uranus-2026-12-01T00:00:00Z",
+      "tone": "woo",
+      "text": "Messages from beyond now arrive on the deli scale. Grandma says thin as possible."
+    },
+    {
+      "id": "daily-2026-12-27-planet-sign-Uranus-2026-12-01T00:00:00Z-zen-0",
+      "eventId": "planet-sign-Uranus-2026-12-01T00:00:00Z",
+      "tone": "zen",
+      "text": "The fog took our flags out of service. Somebody on the next boat speaks excellent saucepan."
+    },
+    {
+      "id": "daily-2026-12-27-planet-sign-Uranus-2026-12-01T00:00:00Z-zen-1",
+      "eventId": "planet-sign-Uranus-2026-12-01T00:00:00Z",
+      "tone": "zen",
+      "text": "When words failed us, we drew maps in the gravy. I finally know where my cousins live."
+    },
+    {
+      "id": "daily-2026-12-27-planet-sign-Uranus-2026-12-01T00:00:00Z-office-0",
+      "eventId": "planet-sign-Uranus-2026-12-01T00:00:00Z",
+      "tone": "office",
+      "text": "The merger was announced in frosting. By the time Legal arrived, someone had eaten the effective date."
+    },
+    {
+      "id": "daily-2026-12-27-planet-sign-Uranus-2026-12-01T00:00:00Z-dating-0",
+      "eventId": "planet-sign-Uranus-2026-12-01T00:00:00Z",
+      "tone": "dating",
+      "text": "Her phone died halfway through our argument. A pizza just arrived with “AND ANOTHER THING” in olives."
+    },
+    {
+      "id": "daily-2026-12-27-planet-sign-Uranus-2026-12-01T00:00:00Z-domestic-0",
+      "eventId": "planet-sign-Uranus-2026-12-01T00:00:00Z",
+      "tone": "domestic",
+      "text": "The neighbors downstairs used to bang on the ceiling. Now they slip dance reviews under the door."
+    },
+    {
+      "id": "daily-2026-12-27-retrograde-Uranus-2026-12-01T00:00:00Z-tech-0",
+      "eventId": "retrograde-Uranus-2026-12-01T00:00:00Z",
+      "tone": "tech",
+      "text": "We got rid of all the buttons for a cleaner design. Our top search term is now “button.”"
+    },
+    {
+      "id": "daily-2026-12-27-retrograde-Uranus-2026-12-01T00:00:00Z-woo-0",
+      "eventId": "retrograde-Uranus-2026-12-01T00:00:00Z",
+      "tone": "woo",
+      "text": "After a year of barefoot living, the grounding coach is willing to hear the case for slippers."
+    },
+    {
+      "id": "daily-2026-12-27-retrograde-Uranus-2026-12-01T00:00:00Z-zen-0",
+      "eventId": "retrograde-Uranus-2026-12-01T00:00:00Z",
+      "tone": "zen",
+      "text": "After years of refusing to wear matching socks, I’m ready to let coincidence back into my life."
+    },
+    {
+      "id": "daily-2026-12-27-retrograde-Uranus-2026-12-01T00:00:00Z-zen-1",
+      "eventId": "retrograde-Uranus-2026-12-01T00:00:00Z",
+      "tone": "zen",
+      "text": "I gave up clocks to live by the sun. In December I let the bakery have a vote."
+    },
+    {
+      "id": "daily-2026-12-27-retrograde-Uranus-2026-12-01T00:00:00Z-office-0",
+      "eventId": "retrograde-Uranus-2026-12-01T00:00:00Z",
+      "tone": "office",
+      "text": "We abolished job titles last year. A courier is downstairs with a parcel for whoever did that."
+    },
+    {
+      "id": "daily-2026-12-27-retrograde-Uranus-2026-12-01T00:00:00Z-dating-0",
+      "eventId": "retrograde-Uranus-2026-12-01T00:00:00Z",
+      "tone": "dating",
+      "text": "We tossed out the whole idea of anniversaries. It’ll be ten years on Friday, if anyone wants to get me tin."
+    },
+    {
+      "id": "daily-2026-12-27-retrograde-Uranus-2026-12-01T00:00:00Z-domestic-0",
+      "eventId": "retrograde-Uranus-2026-12-01T00:00:00Z",
+      "tone": "domestic",
+      "text": "I left home to escape Sunday dinner at four. Could everyone please be here by three forty-five so we can eat on time?"
+    },
+    {
+      "id": "daily-2026-12-27-planet-sign-Venus-2026-12-04T08:12:43Z-tech-0",
+      "eventId": "planet-sign-Venus-2026-12-04T08:12:43Z",
+      "tone": "tech",
+      "text": "My brother asked me to recover his hard drive. I turned the thumbnails off before he had to ask."
+    },
+    {
+      "id": "daily-2026-12-27-planet-sign-Venus-2026-12-04T08:12:43Z-woo-0",
+      "eventId": "planet-sign-Venus-2026-12-04T08:12:43Z",
+      "tone": "woo",
+      "text": "The couples clairvoyant saw a future together and a very good reason to offer separate receipts."
+    },
+    {
+      "id": "daily-2026-12-27-planet-sign-Venus-2026-12-04T08:12:43Z-zen-0",
+      "eventId": "planet-sign-Venus-2026-12-04T08:12:43Z",
+      "tone": "zen",
+      "text": "A friend who knows the real reason can still be counted on to blame the traffic."
+    },
+    {
+      "id": "daily-2026-12-27-planet-sign-Venus-2026-12-04T08:12:43Z-zen-1",
+      "eventId": "planet-sign-Venus-2026-12-04T08:12:43Z",
+      "tone": "zen",
+      "text": "She turned up the radio while I cried in the taxi. I think of her fondly whenever I hear a mattress ad."
+    },
+    {
+      "id": "daily-2026-12-27-planet-sign-Venus-2026-12-04T08:12:43Z-office-0",
+      "eventId": "planet-sign-Venus-2026-12-04T08:12:43Z",
+      "tone": "office",
+      "text": "My manager keeps a crossword on her desk so anyone walking in on a good cry can help with six down."
+    },
+    {
+      "id": "daily-2026-12-27-planet-sign-Venus-2026-12-04T08:12:43Z-dating-0",
+      "eventId": "planet-sign-Venus-2026-12-04T08:12:43Z",
+      "tone": "dating",
+      "text": "She knows my real hair color and I know her stage name. At karaoke we pretend we’ve just met."
+    },
+    {
+      "id": "daily-2026-12-27-planet-sign-Venus-2026-12-04T08:12:43Z-domestic-0",
+      "eventId": "planet-sign-Venus-2026-12-04T08:12:43Z",
+      "tone": "domestic",
+      "text": "He knows I sing both parts of the duet in the bath. When we have company he runs the blender."
+    },
+    {
+      "id": "daily-2026-12-27-retrograde-Jupiter-2026-12-13T00:56:36Z-tech-0",
+      "eventId": "retrograde-Jupiter-2026-12-13T00:56:36Z",
+      "tone": "tech",
+      "text": "Downloads tripled last month. Perhaps we should let people update without reinstalling."
+    },
+    {
+      "id": "daily-2026-12-27-retrograde-Jupiter-2026-12-13T00:56:36Z-woo-0",
+      "eventId": "retrograde-Jupiter-2026-12-13T00:56:36Z",
+      "tone": "woo",
+      "text": "The abundance coach checked her progress photos. Same money tree, bigger pot."
+    },
+    {
+      "id": "daily-2026-12-27-retrograde-Jupiter-2026-12-13T00:56:36Z-zen-0",
+      "eventId": "retrograde-Jupiter-2026-12-13T00:56:36Z",
+      "tone": "zen",
+      "text": "I checked my progress in Italian. I can now get lost in much more interesting neighborhoods."
+    },
+    {
+      "id": "daily-2026-12-27-retrograde-Jupiter-2026-12-13T00:56:36Z-zen-1",
+      "eventId": "retrograde-Jupiter-2026-12-13T00:56:36Z",
+      "tone": "zen",
+      "text": "My garden is a third the size it was last year. I’ve met all the tomatoes."
+    },
+    {
+      "id": "daily-2026-12-27-retrograde-Jupiter-2026-12-13T00:56:36Z-office-0",
+      "eventId": "retrograde-Jupiter-2026-12-13T00:56:36Z",
+      "tone": "office",
+      "text": "We’ve opened four new branches since June. Two of them are the same branch under better management."
+    },
+    {
+      "id": "daily-2026-12-27-retrograde-Jupiter-2026-12-13T00:56:36Z-dating-0",
+      "eventId": "retrograde-Jupiter-2026-12-13T00:56:36Z",
+      "tone": "dating",
+      "text": "We used to finish each other’s sentences. These days we let each other finish, which took considerably more work."
+    },
+    {
+      "id": "daily-2026-12-27-retrograde-Jupiter-2026-12-13T00:56:36Z-domestic-0",
+      "eventId": "retrograde-Jupiter-2026-12-13T00:56:36Z",
+      "tone": "domestic",
+      "text": "Last year I put up forty jars of jam. This year I’m hoping to open one without calling my brother."
+    },
+    {
+      "id": "daily-2026-12-27-planet-sign-Sun-2026-12-21T20:50:14Z-tech-0",
+      "eventId": "planet-sign-Sun-2026-12-21T20:50:14Z",
+      "tone": "tech",
+      "text": "I’ve maintained this software long enough to see my own name move from the intern list to the compatibility issues."
+    },
+    {
+      "id": "daily-2026-12-27-planet-sign-Sun-2026-12-21T20:50:14Z-woo-0",
+      "eventId": "planet-sign-Sun-2026-12-21T20:50:14Z",
+      "tone": "woo",
+      "text": "After twenty winters tending the sacred flame, Len earned the title of Keeper. People still ask him for a light."
+    },
+    {
+      "id": "daily-2026-12-27-planet-sign-Sun-2026-12-21T20:50:14Z-zen-0",
+      "eventId": "planet-sign-Sun-2026-12-21T20:50:14Z",
+      "tone": "zen",
+      "text": "After thirty years of mending fishing nets, I can tie six knots and tell the truth about almost any fish."
+    },
+    {
+      "id": "daily-2026-12-27-planet-sign-Sun-2026-12-21T20:50:14Z-zen-1",
+      "eventId": "planet-sign-Sun-2026-12-21T20:50:14Z",
+      "tone": "zen",
+      "text": "It takes years to become a regular. Mostly you just go in for the pie."
+    },
+    {
+      "id": "daily-2026-12-27-planet-sign-Sun-2026-12-21T20:50:14Z-office-0",
+      "eventId": "planet-sign-Sun-2026-12-21T20:50:14Z",
+      "tone": "office",
+      "text": "It took thirty years to get my name on the door. I still come in early to polish it."
+    },
+    {
+      "id": "daily-2026-12-27-planet-sign-Sun-2026-12-21T20:50:14Z-dating-0",
+      "eventId": "planet-sign-Sun-2026-12-21T20:50:14Z",
+      "tone": "dating",
+      "text": "After eight years of marriage I’ve earned a place in her wallet. I’m the tiny head behind the dog."
+    },
+    {
+      "id": "daily-2026-12-27-planet-sign-Sun-2026-12-21T20:50:14Z-domestic-0",
+      "eventId": "planet-sign-Sun-2026-12-21T20:50:14Z",
+      "tone": "domestic",
+      "text": "After ten years of hemming my own pants I’ve become the person people stand on a chair for."
+    },
+    {
+      "id": "daily-2026-12-27-planet-sign-Mercury-2026-12-25T18:22:29Z-tech-0",
+      "eventId": "planet-sign-Mercury-2026-12-25T18:22:29Z",
+      "tone": "tech",
+      "text": "Our setup guide lost the word “simply” when we made the author try it on a borrowed laptop."
+    },
+    {
+      "id": "daily-2026-12-27-planet-sign-Mercury-2026-12-25T18:22:29Z-woo-0",
+      "eventId": "planet-sign-Mercury-2026-12-25T18:22:29Z",
+      "tone": "woo",
+      "text": "The retreat has replaced “follow your bliss” with “keep the lake on your left.” We got everybody back."
+    },
+    {
+      "id": "daily-2026-12-27-planet-sign-Mercury-2026-12-25T18:22:29Z-zen-0",
+      "eventId": "planet-sign-Mercury-2026-12-25T18:22:29Z",
+      "tone": "zen",
+      "text": "“Bear left” took on a welcome new meaning when the ranger added “about ten minutes ago.”"
+    },
+    {
+      "id": "daily-2026-12-27-planet-sign-Mercury-2026-12-25T18:22:29Z-zen-1",
+      "eventId": "planet-sign-Mercury-2026-12-25T18:22:29Z",
+      "tone": "zen",
+      "text": "Give directions from the bus stop. The statue hasn’t been a general since the pigeons took over."
+    },
+    {
+      "id": "daily-2026-12-27-planet-sign-Mercury-2026-12-25T18:22:29Z-office-0",
+      "eventId": "planet-sign-Mercury-2026-12-25T18:22:29Z",
+      "tone": "office",
+      "text": "We tested the emergency handbook in a drill. Page one asks you to locate the handbook."
+    },
+    {
+      "id": "daily-2026-12-27-planet-sign-Mercury-2026-12-25T18:22:29Z-dating-0",
+      "eventId": "planet-sign-Mercury-2026-12-25T18:22:29Z",
+      "tone": "dating",
+      "text": "He said he’d always be there for me. I asked which terminal and he sent a photo of the sign."
+    },
+    {
+      "id": "daily-2026-12-27-planet-sign-Mercury-2026-12-25T18:22:29Z-domestic-0",
+      "eventId": "planet-sign-Mercury-2026-12-25T18:22:29Z",
+      "tone": "domestic",
+      "text": "The moving boxes marked “Essentials” can wait. Find the one marked “Plunger.”"
+    },
+    {
+      "id": "daily-2026-12-27-moon-sign-Leo-2026-12-25T21:12:17Z-tech-0",
+      "eventId": "moon-sign-Leo-2026-12-25T21:12:17Z",
+      "tone": "tech",
+      "text": "I know the applause is built into the language app. I still switch to speaker for the last question."
+    },
+    {
+      "id": "daily-2026-12-27-moon-sign-Leo-2026-12-25T21:12:17Z-woo-0",
+      "eventId": "moon-sign-Leo-2026-12-25T21:12:17Z",
+      "tone": "woo",
+      "text": "The inner child kept peeking through the curtain to see if anyone had brought flowers."
+    },
+    {
+      "id": "daily-2026-12-27-moon-sign-Leo-2026-12-25T21:12:17Z-zen-0",
+      "eventId": "moon-sign-Leo-2026-12-25T21:12:17Z",
+      "tone": "zen",
+      "text": "I wore my good hat to the pond. A small boy pointed, which was precisely the effect I was after."
+    },
+    {
+      "id": "daily-2026-12-27-moon-sign-Leo-2026-12-25T21:12:17Z-zen-1",
+      "eventId": "moon-sign-Leo-2026-12-25T21:12:17Z",
+      "tone": "zen",
+      "text": "Some days it helps to be greeted as if you’ve fought your way home through wolves. Dogs understand this."
+    },
+    {
+      "id": "daily-2026-12-27-moon-sign-Leo-2026-12-25T21:12:17Z-office-0",
+      "eventId": "moon-sign-Leo-2026-12-25T21:12:17Z",
+      "tone": "office",
+      "text": "Someone thanked me in the minutes. I’ve ordered the bound edition."
+    },
+    {
+      "id": "daily-2026-12-27-moon-sign-Leo-2026-12-25T21:12:17Z-dating-0",
+      "eventId": "moon-sign-Leo-2026-12-25T21:12:17Z",
+      "tone": "dating",
+      "text": "She whistled when I came down the stairs in my new suit. I went back up for my hat very slowly."
+    },
+    {
+      "id": "daily-2026-12-27-moon-sign-Leo-2026-12-25T21:12:17Z-domestic-0",
+      "eventId": "moon-sign-Leo-2026-12-25T21:12:17Z",
+      "tone": "domestic",
+      "text": "I like living alone, though occasionally I do need someone to come over and look at the grill marks."
+    },
+    {
+      "id": "daily-2026-12-27-conjunction-Jupiter-Moon-2026-12-27T11:39:52Z-tech-0",
+      "eventId": "conjunction-Jupiter-Moon-2026-12-27T11:39:52Z",
+      "tone": "tech",
+      "text": "A player asked if she could pet the dog. The next patch included a dog park and a week of paid leave for her wizard."
+    },
+    {
+      "id": "daily-2026-12-27-conjunction-Jupiter-Moon-2026-12-27T11:39:52Z-woo-0",
+      "eventId": "conjunction-Jupiter-Moon-2026-12-27T11:39:52Z",
+      "tone": "woo",
+      "text": "One tremble in the sharing circle and the healer was out back shearing a second alpaca for the blanket."
+    },
+    {
+      "id": "daily-2026-12-27-conjunction-Jupiter-Moon-2026-12-27T11:39:52Z-zen-0",
+      "eventId": "conjunction-Jupiter-Moon-2026-12-27T11:39:52Z",
+      "tone": "zen",
+      "text": "I said I missed the sea and my brother drove me there. We sat in the car with the windows down an inch."
+    },
+    {
+      "id": "daily-2026-12-27-conjunction-Jupiter-Moon-2026-12-27T11:39:52Z-zen-1",
+      "eventId": "conjunction-Jupiter-Moon-2026-12-27T11:39:52Z",
+      "tone": "zen",
+      "text": "One tear at the station and Aunt Dot packed me a second lunch for the return journey in March."
+    },
+    {
+      "id": "daily-2026-12-27-conjunction-Jupiter-Moon-2026-12-27T11:39:52Z-office-0",
+      "eventId": "conjunction-Jupiter-Moon-2026-12-27T11:39:52Z",
+      "tone": "office",
+      "text": "My manager heard my cat was off her food. The chef from the executive dining room would like a word with her."
+    },
+    {
+      "id": "daily-2026-12-27-conjunction-Jupiter-Moon-2026-12-27T11:39:52Z-dating-0",
+      "eventId": "conjunction-Jupiter-Moon-2026-12-27T11:39:52Z",
+      "tone": "dating",
+      "text": "I said I was a little nervous. She brought her entire bowling team to cheer me on."
+    },
+    {
+      "id": "daily-2026-12-27-conjunction-Jupiter-Moon-2026-12-27T11:39:52Z-domestic-0",
+      "eventId": "conjunction-Jupiter-Moon-2026-12-27T11:39:52Z",
+      "tone": "domestic",
+      "text": "My roommate sounded homesick so I made her mom’s stew. Her mom is on the train to supervise the dumplings."
+    },
+    {
+      "id": "daily-2026-12-27-conjunction-Sun-Mercury-2026-12-27T11:54:56Z-tech-0",
+      "eventId": "conjunction-Sun-Mercury-2026-12-27T11:54:56Z",
+      "tone": "tech",
+      "text": "I signed the error message so people would know who to contact. Now my name is a verb."
+    },
+    {
+      "id": "daily-2026-12-27-conjunction-Sun-Mercury-2026-12-27T11:54:56Z-woo-0",
+      "eventId": "conjunction-Sun-Mercury-2026-12-27T11:54:56Z",
+      "tone": "woo",
+      "text": "Asked to channel his higher self, the guru dictated his own back cover blurb."
+    },
+    {
+      "id": "daily-2026-12-27-conjunction-Sun-Mercury-2026-12-27T11:54:56Z-zen-0",
+      "eventId": "conjunction-Sun-Mercury-2026-12-27T11:54:56Z",
+      "tone": "zen",
+      "text": "I signed my name with a flourish and spent the rest of the day feeling obliged to live up to the loop."
+    },
+    {
+      "id": "daily-2026-12-27-conjunction-Sun-Mercury-2026-12-27T11:54:56Z-zen-1",
+      "eventId": "conjunction-Sun-Mercury-2026-12-27T11:54:56Z",
+      "tone": "zen",
+      "text": "You can take back a rash statement. The rest of you is welcome to stay for dessert."
+    },
+    {
+      "id": "daily-2026-12-27-conjunction-Sun-Mercury-2026-12-27T11:54:56Z-office-0",
+      "eventId": "conjunction-Sun-Mercury-2026-12-27T11:54:56Z",
+      "tone": "office",
+      "text": "I wrote “I take full responsibility” for three directors and got a reputation for owning my mistakes."
+    },
+    {
+      "id": "daily-2026-12-27-conjunction-Sun-Mercury-2026-12-27T11:54:56Z-dating-0",
+      "eventId": "conjunction-Sun-Mercury-2026-12-27T11:54:56Z",
+      "tone": "dating",
+      "text": "I used her name so often in my love letter that I signed it with hers too."
+    },
+    {
+      "id": "daily-2026-12-27-conjunction-Sun-Mercury-2026-12-27T11:54:56Z-domestic-0",
+      "eventId": "conjunction-Sun-Mercury-2026-12-27T11:54:56Z",
+      "tone": "domestic",
+      "text": "I wrote “Please stop slamming the gate” in my nicest handwriting and the whole block knew it was me."
+    },
+    {
+      "id": "daily-2026-12-27-moon-sign-Virgo-2026-12-27T22:12:51Z-tech-0",
+      "eventId": "moon-sign-Virgo-2026-12-27T22:12:51Z",
+      "tone": "tech",
+      "text": "I moved Delete a polite distance from Rename and felt my jaw unclench."
+    },
+    {
+      "id": "daily-2026-12-27-moon-sign-Virgo-2026-12-27T22:12:51Z-woo-0",
+      "eventId": "moon-sign-Virgo-2026-12-27T22:12:51Z",
+      "tone": "woo",
+      "text": "A folded washcloth under the singing bowl has restored peace to the apartment downstairs."
+    },
+    {
+      "id": "daily-2026-12-27-moon-sign-Virgo-2026-12-27T22:12:51Z-zen-0",
+      "eventId": "moon-sign-Virgo-2026-12-27T22:12:51Z",
+      "tone": "zen",
+      "text": "I moved the reading lamp six inches and my detective acquired several new suspects."
+    },
+    {
+      "id": "daily-2026-12-27-moon-sign-Virgo-2026-12-27T22:12:51Z-zen-1",
+      "eventId": "moon-sign-Virgo-2026-12-27T22:12:51Z",
+      "tone": "zen",
+      "text": "Try cutting the itchy tag out of the collar before reconsidering your entire personality."
+    },
+    {
+      "id": "daily-2026-12-27-moon-sign-Virgo-2026-12-27T22:12:51Z-office-0",
+      "eventId": "moon-sign-Virgo-2026-12-27T22:12:51Z",
+      "tone": "office",
+      "text": "I put the meeting room number on both sides of the door. Now we can tell the pizza guy where we are."
+    },
+    {
+      "id": "daily-2026-12-27-moon-sign-Virgo-2026-12-27T22:12:51Z-dating-0",
+      "eventId": "moon-sign-Virgo-2026-12-27T22:12:51Z",
+      "tone": "dating",
+      "text": "We swapped sides so our elbows wouldn’t bump over dinner. I can finally give this crush my full attention."
+    },
+    {
+      "id": "daily-2026-12-27-moon-sign-Virgo-2026-12-27T22:12:51Z-domestic-0",
+      "eventId": "moon-sign-Virgo-2026-12-27T22:12:51Z",
+      "tone": "domestic",
+      "text": "I put a felt pad under the short table leg. My coffee has stopped showing me how nervous I am."
+    }
+  ],
+  "explanations": [
+    {
+      "eventId": "planet-sign-Jupiter-2026-12-01T00:00:00Z",
+      "text": "Astrologers give Jupiter the job of enlarging whatever it touches, and Leo has a flair for putting affection on display. Under this heading, the pleasure of giving freely can come with a fondness for applause."
+    },
+    {
+      "eventId": "planet-sign-Mars-2026-12-01T00:00:00Z",
+      "text": "In astrology, Mars supplies the drive to tackle a problem and Virgo spots the detail that needs attention. The symbolism fits the kind of determination it takes to get one tiny, crucial part exactly right."
+    },
+    {
+      "eventId": "planet-sign-Neptune-2026-12-01T00:00:00Z",
+      "text": "Modern astrologers associate Neptune with imagination and the way a compelling dream can blur the details. Aries adds the urge to go first, so the first step in pursuit of an ideal may be much clearer than the destination."
+    },
+    {
+      "eventId": "planet-sign-Pluto-2026-12-01T00:00:00Z",
+      "text": "Modern astrology links Pluto with deep shifts in power and Aquarius with groups and the systems they build. The question on file is who gets to make decisions when everyone supposedly has an equal say."
+    },
+    {
+      "eventId": "planet-sign-Saturn-2026-12-01T00:00:00Z",
+      "text": "Aries represents the impulse to begin, while Saturn stands for limits and the discipline to work within them. Astrologers read the tension between the two as the challenge of finding a pace that can outlast the first burst of courage."
+    },
+    {
+      "eventId": "planet-sign-Uranus-2026-12-01T00:00:00Z",
+      "text": "Gemini covers the exchange of ideas in astrology, right down to how a message travels. Modern astrologers associate Uranus with sudden departures from custom, so a familiar conversation carried on in an unfamiliar way fits this entry."
+    },
+    {
+      "eventId": "retrograde-Uranus-2026-12-01T00:00:00Z",
+      "text": "Astrologers often read a planet’s apparent backward motion as a cue to revisit its themes. For Uranus, the modern symbol of freedom and upheaval, that means taking a second look at whether breaking an old habit actually opened up more choices."
+    },
+    {
+      "eventId": "planet-sign-Venus-2026-12-04T08:12:43Z",
+      "text": "Venus represents the wish to connect, and Scorpio brings a keen awareness of what it costs to be vulnerable. In astrological terms, keeping a confidence can be as much an expression of affection as sharing one."
+    },
+    {
+      "eventId": "retrograde-Jupiter-2026-12-13T00:56:36Z",
+      "text": "Jupiter stands for growth, confidence and the beliefs behind big ambitions. Astrology treats its apparent backward motion as a period of review, with the definition of progress itself up for reconsideration."
+    },
+    {
+      "eventId": "planet-sign-Sun-2026-12-21T20:50:14Z",
+      "text": "In astrology, the Sun represents a sense of identity and purpose. Capricorn gives that purpose a long timetable, with a person’s steady work at a craft becoming part of who they are."
+    },
+    {
+      "eventId": "planet-sign-Mercury-2026-12-25T18:22:29Z",
+      "text": "Astrologers put language and reasoning in Mercury’s care. In practical Capricorn, the measure of a good explanation is whether someone can use it to turn a distant goal into a series of manageable steps."
+    },
+    {
+      "eventId": "moon-sign-Leo-2026-12-25T21:12:17Z",
+      "text": "The Moon stands for emotional comfort in astrology, and Leo is associated with warmth and recognition. Their shared theme is the reassurance of being noticed, especially by someone whose good opinion matters."
+    },
+    {
+      "eventId": "conjunction-Jupiter-Moon-2026-12-27T11:39:52Z",
+      "text": "Astrologers read a conjunction by blending the meanings of the two bodies. Jupiter symbolizes abundance and the Moon represents feelings and care, a combination often pictured as a generous response to even a small sign of distress."
+    },
+    {
+      "eventId": "conjunction-Sun-Mercury-2026-12-27T11:54:56Z",
+      "text": "A conjunction puts two symbols under one heading in astrology. With the Sun representing identity and Mercury representing speech and thought, the line between defending an idea and defending the person who voiced it can get very fine."
+    },
+    {
+      "eventId": "moon-sign-Virgo-2026-12-27T22:12:51Z",
+      "text": "Astrology associates the Moon with feeling safe and settled, while Virgo has an eye for useful improvements. The comfort in this pairing comes from finding one small thing that can be put right even when the larger situation is still unresolved."
+    }
+  ]
+}
