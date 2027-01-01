@@ -1,0 +1,307 @@
+{
+  "schemaVersion": 1,
+  "validFrom": "2029-12-01T00:00:00Z",
+  "validUntil": "2030-01-01T00:00:00Z",
+  "source": {
+    "name": "pyswisseph",
+    "version": "2.10.03",
+    "url": "https://github.com/astrorigin/pyswisseph",
+    "ephemeris": "Moshier (built into Swiss Ephemeris)",
+    "coordinates": "geocentric tropical ecliptic",
+    "timeScale": "UT"
+  },
+  "events": [
+    {
+      "id": "moon-sign-Libra-2029-12-01T00:00:00Z",
+      "kind": "moon-sign",
+      "subject": "Libra",
+      "startsAt": "2029-12-01T00:00:00Z",
+      "endsAt": "2029-12-02T16:54:07Z",
+      "fact": "The Moon is in tropical Libra (geocentric zodiac)."
+    },
+    {
+      "id": "planet-sign-Jupiter-2029-12-01T00:00:00Z",
+      "kind": "planet-sign",
+      "subject": "Jupiter",
+      "startsAt": "2029-12-01T00:00:00Z",
+      "endsAt": "2030-01-01T00:00:00Z",
+      "fact": "Jupiter has been in tropical Scorpio since 2029-09-24 (geocentric zodiac).",
+      "sign": "Scorpio"
+    },
+    {
+      "id": "planet-sign-Mars-2029-12-01T00:00:00Z",
+      "kind": "planet-sign",
+      "subject": "Mars",
+      "startsAt": "2029-12-01T00:00:00Z",
+      "endsAt": "2029-12-13T05:24:53Z",
+      "fact": "Mars has been in tropical Capricorn since 2029-11-04 (geocentric zodiac).",
+      "sign": "Capricorn"
+    },
+    {
+      "id": "planet-sign-Mercury-2029-12-01T00:00:00Z",
+      "kind": "planet-sign",
+      "subject": "Mercury",
+      "startsAt": "2029-12-01T00:00:00Z",
+      "endsAt": "2029-12-03T22:47:08Z",
+      "fact": "Mercury has been in tropical Sagittarius since 2029-11-13 (geocentric zodiac).",
+      "sign": "Sagittarius"
+    },
+    {
+      "id": "planet-sign-Neptune-2029-12-01T00:00:00Z",
+      "kind": "planet-sign",
+      "subject": "Neptune",
+      "startsAt": "2029-12-01T00:00:00Z",
+      "endsAt": "2030-01-01T00:00:00Z",
+      "fact": "Neptune has been in tropical Aries since 2026-01-26 (geocentric zodiac).",
+      "sign": "Aries"
+    },
+    {
+      "id": "planet-sign-Pluto-2029-12-01T00:00:00Z",
+      "kind": "planet-sign",
+      "subject": "Pluto",
+      "startsAt": "2029-12-01T00:00:00Z",
+      "endsAt": "2030-01-01T00:00:00Z",
+      "fact": "Pluto has been in tropical Aquarius since 2024-11-19 (geocentric zodiac).",
+      "sign": "Aquarius"
+    },
+    {
+      "id": "planet-sign-Saturn-2029-12-01T00:00:00Z",
+      "kind": "planet-sign",
+      "subject": "Saturn",
+      "startsAt": "2029-12-01T00:00:00Z",
+      "endsAt": "2030-01-01T00:00:00Z",
+      "fact": "Saturn has been in tropical Taurus since 2028-04-13 (geocentric zodiac).",
+      "sign": "Taurus"
+    },
+    {
+      "id": "planet-sign-Sun-2029-12-01T00:00:00Z",
+      "kind": "planet-sign",
+      "subject": "Sun",
+      "startsAt": "2029-12-01T00:00:00Z",
+      "endsAt": "2029-12-21T14:14:07Z",
+      "fact": "Sun has been in tropical Sagittarius since 2029-11-22 (geocentric zodiac).",
+      "sign": "Sagittarius"
+    },
+    {
+      "id": "planet-sign-Uranus-2029-12-01T00:00:00Z",
+      "kind": "planet-sign",
+      "subject": "Uranus",
+      "startsAt": "2029-12-01T00:00:00Z",
+      "endsAt": "2030-01-01T00:00:00Z",
+      "fact": "Uranus has been in tropical Gemini since 2026-04-26 (geocentric zodiac).",
+      "sign": "Gemini"
+    },
+    {
+      "id": "planet-sign-Venus-2029-12-01T00:00:00Z",
+      "kind": "planet-sign",
+      "subject": "Venus",
+      "startsAt": "2029-12-01T00:00:00Z",
+      "endsAt": "2030-01-01T00:00:00Z",
+      "fact": "Venus has been in tropical Capricorn since 2029-11-05 (geocentric zodiac).",
+      "sign": "Capricorn"
+    },
+    {
+      "id": "retrograde-Neptune-2029-12-01T00:00:00Z",
+      "kind": "retrograde",
+      "subject": "Neptune",
+      "startsAt": "2029-12-01T00:00:00Z",
+      "endsAt": "2029-12-19T08:24:17Z",
+      "fact": "Neptune is in apparent retrograde motion as seen from Earth."
+    },
+    {
+      "id": "retrograde-Saturn-2029-12-01T00:00:00Z",
+      "kind": "retrograde",
+      "subject": "Saturn",
+      "startsAt": "2029-12-01T00:00:00Z",
+      "endsAt": "2030-01-01T00:00:00Z",
+      "fact": "Saturn is in apparent retrograde motion as seen from Earth."
+    },
+    {
+      "id": "retrograde-Uranus-2029-12-01T00:00:00Z",
+      "kind": "retrograde",
+      "subject": "Uranus",
+      "startsAt": "2029-12-01T00:00:00Z",
+      "endsAt": "2030-01-01T00:00:00Z",
+      "fact": "Uranus is in apparent retrograde motion as seen from Earth."
+    },
+    {
+      "id": "moon-sign-Scorpio-2029-12-02T16:54:07Z",
+      "kind": "moon-sign",
+      "subject": "Scorpio",
+      "startsAt": "2029-12-02T16:54:07Z",
+      "endsAt": "2029-12-04T16:52:16Z",
+      "fact": "The Moon is in tropical Scorpio (geocentric zodiac)."
+    },
+    {
+      "id": "planet-sign-Mercury-2029-12-03T22:47:08Z",
+      "kind": "planet-sign",
+      "subject": "Mercury",
+      "startsAt": "2029-12-03T22:47:08Z",
+      "endsAt": "2030-01-01T00:00:00Z",
+      "fact": "Mercury has been in tropical Capricorn since 2029-12-03 (geocentric zodiac).",
+      "sign": "Capricorn"
+    },
+    {
+      "id": "moon-sign-Sagittarius-2029-12-04T16:52:16Z",
+      "kind": "moon-sign",
+      "subject": "Sagittarius",
+      "startsAt": "2029-12-04T16:52:16Z",
+      "endsAt": "2029-12-06T17:11:09Z",
+      "fact": "The Moon is in tropical Sagittarius (geocentric zodiac)."
+    },
+    {
+      "id": "moon-phase-new Moon-2029-12-04T23:25:02Z",
+      "kind": "moon-phase",
+      "subject": "new Moon",
+      "startsAt": "2029-12-04T23:25:02Z",
+      "endsAt": "2029-12-06T06:27:27Z",
+      "fact": "The Moon is near its new Moon phase (within 9 degrees of the phase angle)."
+    },
+    {
+      "id": "moon-sign-Capricorn-2029-12-06T17:11:09Z",
+      "kind": "moon-sign",
+      "subject": "Capricorn",
+      "startsAt": "2029-12-06T17:11:09Z",
+      "endsAt": "2029-12-08T19:41:15Z",
+      "fact": "The Moon is in tropical Capricorn (geocentric zodiac)."
+    },
+    {
+      "id": "moon-sign-Aquarius-2029-12-08T19:41:15Z",
+      "kind": "moon-sign",
+      "subject": "Aquarius",
+      "startsAt": "2029-12-08T19:41:15Z",
+      "endsAt": "2029-12-11T01:43:32Z",
+      "fact": "The Moon is in tropical Aquarius (geocentric zodiac)."
+    },
+    {
+      "id": "moon-sign-Pisces-2029-12-11T01:43:32Z",
+      "kind": "moon-sign",
+      "subject": "Pisces",
+      "startsAt": "2029-12-11T01:43:32Z",
+      "endsAt": "2029-12-13T11:30:57Z",
+      "fact": "The Moon is in tropical Pisces (geocentric zodiac)."
+    },
+    {
+      "id": "moon-phase-first-quarter Moon-2029-12-11T22:53:08Z",
+      "kind": "moon-phase",
+      "subject": "first-quarter Moon",
+      "startsAt": "2029-12-11T22:53:08Z",
+      "endsAt": "2029-12-13T13:07:35Z",
+      "fact": "The Moon is near its first-quarter Moon phase (within 9 degrees of the phase angle)."
+    },
+    {
+      "id": "planet-sign-Mars-2029-12-13T05:24:53Z",
+      "kind": "planet-sign",
+      "subject": "Mars",
+      "startsAt": "2029-12-13T05:24:53Z",
+      "endsAt": "2030-01-01T00:00:00Z",
+      "fact": "Mars has been in tropical Aquarius since 2029-12-13 (geocentric zodiac).",
+      "sign": "Aquarius"
+    },
+    {
+      "id": "moon-sign-Aries-2029-12-13T11:30:57Z",
+      "kind": "moon-sign",
+      "subject": "Aries",
+      "startsAt": "2029-12-13T11:30:57Z",
+      "endsAt": "2029-12-15T23:48:38Z",
+      "fact": "The Moon is in tropical Aries (geocentric zodiac)."
+    },
+    {
+      "id": "moon-sign-Taurus-2029-12-15T23:48:38Z",
+      "kind": "moon-sign",
+      "subject": "Taurus",
+      "startsAt": "2029-12-15T23:48:38Z",
+      "endsAt": "2029-12-18T12:33:05Z",
+      "fact": "The Moon is in tropical Taurus (geocentric zodiac)."
+    },
+    {
+      "id": "retrograde-Venus-2029-12-16T23:47:26Z",
+      "kind": "retrograde",
+      "subject": "Venus",
+      "startsAt": "2029-12-16T23:47:26Z",
+      "endsAt": "2030-01-01T00:00:00Z",
+      "fact": "Venus is in apparent retrograde motion as seen from Earth."
+    },
+    {
+      "id": "moon-sign-Gemini-2029-12-18T12:33:05Z",
+      "kind": "moon-sign",
+      "subject": "Gemini",
+      "startsAt": "2029-12-18T12:33:05Z",
+      "endsAt": "2029-12-21T00:03:20Z",
+      "fact": "The Moon is in tropical Gemini (geocentric zodiac)."
+    },
+    {
+      "id": "moon-phase-full Moon-2029-12-20T03:29:20Z",
+      "kind": "moon-phase",
+      "subject": "full Moon",
+      "startsAt": "2029-12-20T03:29:20Z",
+      "endsAt": "2029-12-21T17:49:14Z",
+      "fact": "The Moon is near its full Moon phase (within 9 degrees of the phase angle)."
+    },
+    {
+      "id": "moon-sign-Cancer-2029-12-21T00:03:20Z",
+      "kind": "moon-sign",
+      "subject": "Cancer",
+      "startsAt": "2029-12-21T00:03:20Z",
+      "endsAt": "2029-12-23T09:31:44Z",
+      "fact": "The Moon is in tropical Cancer (geocentric zodiac)."
+    },
+    {
+      "id": "planet-sign-Sun-2029-12-21T14:14:07Z",
+      "kind": "planet-sign",
+      "subject": "Sun",
+      "startsAt": "2029-12-21T14:14:07Z",
+      "endsAt": "2030-01-01T00:00:00Z",
+      "fact": "Sun has been in tropical Capricorn since 2029-12-21 (geocentric zodiac).",
+      "sign": "Capricorn"
+    },
+    {
+      "id": "retrograde-Mercury-2029-12-22T05:50:40Z",
+      "kind": "retrograde",
+      "subject": "Mercury",
+      "startsAt": "2029-12-22T05:50:40Z",
+      "endsAt": "2030-01-01T00:00:00Z",
+      "fact": "Mercury is in apparent retrograde motion as seen from Earth."
+    },
+    {
+      "id": "moon-sign-Leo-2029-12-23T09:31:44Z",
+      "kind": "moon-sign",
+      "subject": "Leo",
+      "startsAt": "2029-12-23T09:31:44Z",
+      "endsAt": "2029-12-25T16:46:40Z",
+      "fact": "The Moon is in tropical Leo (geocentric zodiac)."
+    },
+    {
+      "id": "moon-sign-Virgo-2029-12-25T16:46:40Z",
+      "kind": "moon-sign",
+      "subject": "Virgo",
+      "startsAt": "2029-12-25T16:46:40Z",
+      "endsAt": "2029-12-27T21:50:11Z",
+      "fact": "The Moon is in tropical Virgo (geocentric zodiac)."
+    },
+    {
+      "id": "moon-phase-last-quarter Moon-2029-12-27T17:01:25Z",
+      "kind": "moon-phase",
+      "subject": "last-quarter Moon",
+      "startsAt": "2029-12-27T17:01:25Z",
+      "endsAt": "2029-12-29T02:23:53Z",
+      "fact": "The Moon is near its last-quarter Moon phase (within 9 degrees of the phase angle)."
+    },
+    {
+      "id": "moon-sign-Libra-2029-12-27T21:50:11Z",
+      "kind": "moon-sign",
+      "subject": "Libra",
+      "startsAt": "2029-12-27T21:50:11Z",
+      "endsAt": "2029-12-30T00:55:05Z",
+      "fact": "The Moon is in tropical Libra (geocentric zodiac)."
+    },
+    {
+      "id": "moon-sign-Scorpio-2029-12-30T00:55:05Z",
+      "kind": "moon-sign",
+      "subject": "Scorpio",
+      "startsAt": "2029-12-30T00:55:05Z",
+      "endsAt": "2030-01-01T00:00:00Z",
+      "fact": "The Moon is in tropical Scorpio (geocentric zodiac)."
+    }
+  ]
+}

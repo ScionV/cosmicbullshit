@@ -1,0 +1,292 @@
+{
+  "schemaVersion": 1,
+  "validFrom": "2029-04-01T00:00:00Z",
+  "validUntil": "2029-05-01T00:00:00Z",
+  "source": {
+    "name": "pyswisseph",
+    "version": "2.10.03",
+    "url": "https://github.com/astrorigin/pyswisseph",
+    "ephemeris": "Moshier (built into Swiss Ephemeris)",
+    "coordinates": "geocentric tropical ecliptic",
+    "timeScale": "UT"
+  },
+  "events": [
+    {
+      "id": "moon-sign-Scorpio-2029-04-01T00:00:00Z",
+      "kind": "moon-sign",
+      "subject": "Scorpio",
+      "startsAt": "2029-04-01T00:00:00Z",
+      "endsAt": "2029-04-02T10:35:59Z",
+      "fact": "The Moon is in tropical Scorpio (geocentric zodiac)."
+    },
+    {
+      "id": "planet-sign-Jupiter-2029-04-01T00:00:00Z",
+      "kind": "planet-sign",
+      "subject": "Jupiter",
+      "startsAt": "2029-04-01T00:00:00Z",
+      "endsAt": "2029-05-01T00:00:00Z",
+      "fact": "Jupiter has been in tropical Libra since 2028-08-24 (geocentric zodiac).",
+      "sign": "Libra"
+    },
+    {
+      "id": "planet-sign-Mars-2029-04-01T00:00:00Z",
+      "kind": "planet-sign",
+      "subject": "Mars",
+      "startsAt": "2029-04-01T00:00:00Z",
+      "endsAt": "2029-04-07T13:09:27Z",
+      "fact": "Mars has been in tropical Libra since 2028-12-21 (geocentric zodiac).",
+      "sign": "Libra"
+    },
+    {
+      "id": "planet-sign-Mercury-2029-04-01T00:00:00Z",
+      "kind": "planet-sign",
+      "subject": "Mercury",
+      "startsAt": "2029-04-01T00:00:00Z",
+      "endsAt": "2029-04-07T08:51:31Z",
+      "fact": "Mercury has been in tropical Aries since 2029-03-23 (geocentric zodiac).",
+      "sign": "Aries"
+    },
+    {
+      "id": "planet-sign-Neptune-2029-04-01T00:00:00Z",
+      "kind": "planet-sign",
+      "subject": "Neptune",
+      "startsAt": "2029-04-01T00:00:00Z",
+      "endsAt": "2029-05-01T00:00:00Z",
+      "fact": "Neptune has been in tropical Aries since 2026-01-26 (geocentric zodiac).",
+      "sign": "Aries"
+    },
+    {
+      "id": "planet-sign-Pluto-2029-04-01T00:00:00Z",
+      "kind": "planet-sign",
+      "subject": "Pluto",
+      "startsAt": "2029-04-01T00:00:00Z",
+      "endsAt": "2029-05-01T00:00:00Z",
+      "fact": "Pluto has been in tropical Aquarius since 2024-11-19 (geocentric zodiac).",
+      "sign": "Aquarius"
+    },
+    {
+      "id": "planet-sign-Saturn-2029-04-01T00:00:00Z",
+      "kind": "planet-sign",
+      "subject": "Saturn",
+      "startsAt": "2029-04-01T00:00:00Z",
+      "endsAt": "2029-05-01T00:00:00Z",
+      "fact": "Saturn has been in tropical Taurus since 2028-04-13 (geocentric zodiac).",
+      "sign": "Taurus"
+    },
+    {
+      "id": "planet-sign-Sun-2029-04-01T00:00:00Z",
+      "kind": "planet-sign",
+      "subject": "Sun",
+      "startsAt": "2029-04-01T00:00:00Z",
+      "endsAt": "2029-04-19T18:55:43Z",
+      "fact": "Sun has been in tropical Aries since 2029-03-20 (geocentric zodiac).",
+      "sign": "Aries"
+    },
+    {
+      "id": "planet-sign-Uranus-2029-04-01T00:00:00Z",
+      "kind": "planet-sign",
+      "subject": "Uranus",
+      "startsAt": "2029-04-01T00:00:00Z",
+      "endsAt": "2029-05-01T00:00:00Z",
+      "fact": "Uranus has been in tropical Gemini since 2026-04-26 (geocentric zodiac).",
+      "sign": "Gemini"
+    },
+    {
+      "id": "planet-sign-Venus-2029-04-01T00:00:00Z",
+      "kind": "planet-sign",
+      "subject": "Venus",
+      "startsAt": "2029-04-01T00:00:00Z",
+      "endsAt": "2029-04-14T05:06:22Z",
+      "fact": "Venus has been in tropical Aries since 2029-03-21 (geocentric zodiac).",
+      "sign": "Aries"
+    },
+    {
+      "id": "retrograde-Jupiter-2029-04-01T00:00:00Z",
+      "kind": "retrograde",
+      "subject": "Jupiter",
+      "startsAt": "2029-04-01T00:00:00Z",
+      "endsAt": "2029-05-01T00:00:00Z",
+      "fact": "Jupiter is in apparent retrograde motion as seen from Earth."
+    },
+    {
+      "id": "retrograde-Mars-2029-04-01T00:00:00Z",
+      "kind": "retrograde",
+      "subject": "Mars",
+      "startsAt": "2029-04-01T00:00:00Z",
+      "endsAt": "2029-05-01T00:00:00Z",
+      "fact": "Mars is in apparent retrograde motion as seen from Earth."
+    },
+    {
+      "id": "moon-sign-Sagittarius-2029-04-02T10:35:59Z",
+      "kind": "moon-sign",
+      "subject": "Sagittarius",
+      "startsAt": "2029-04-02T10:35:59Z",
+      "endsAt": "2029-04-04T14:09:58Z",
+      "fact": "The Moon is in tropical Sagittarius (geocentric zodiac)."
+    },
+    {
+      "id": "moon-sign-Capricorn-2029-04-04T14:09:58Z",
+      "kind": "moon-sign",
+      "subject": "Capricorn",
+      "startsAt": "2029-04-04T14:09:58Z",
+      "endsAt": "2029-04-06T21:39:16Z",
+      "fact": "The Moon is in tropical Capricorn (geocentric zodiac)."
+    },
+    {
+      "id": "moon-phase-last-quarter Moon-2029-04-05T01:59:50Z",
+      "kind": "moon-phase",
+      "subject": "last-quarter Moon",
+      "startsAt": "2029-04-05T01:59:50Z",
+      "endsAt": "2029-04-06T14:09:14Z",
+      "fact": "The Moon is near its last-quarter Moon phase (within 9 degrees of the phase angle)."
+    },
+    {
+      "id": "moon-sign-Aquarius-2029-04-06T21:39:16Z",
+      "kind": "moon-sign",
+      "subject": "Aquarius",
+      "startsAt": "2029-04-06T21:39:16Z",
+      "endsAt": "2029-04-09T08:19:20Z",
+      "fact": "The Moon is in tropical Aquarius (geocentric zodiac)."
+    },
+    {
+      "id": "planet-sign-Mercury-2029-04-07T08:51:31Z",
+      "kind": "planet-sign",
+      "subject": "Mercury",
+      "startsAt": "2029-04-07T08:51:31Z",
+      "endsAt": "2029-05-01T00:00:00Z",
+      "fact": "Mercury has been in tropical Taurus since 2029-04-07 (geocentric zodiac).",
+      "sign": "Taurus"
+    },
+    {
+      "id": "planet-sign-Mars-2029-04-07T13:09:27Z",
+      "kind": "planet-sign",
+      "subject": "Mars",
+      "startsAt": "2029-04-07T13:09:27Z",
+      "endsAt": "2029-05-01T00:00:00Z",
+      "fact": "Mars has been in tropical Virgo since 2029-04-07 (geocentric zodiac).",
+      "sign": "Virgo"
+    },
+    {
+      "id": "moon-sign-Pisces-2029-04-09T08:19:20Z",
+      "kind": "moon-sign",
+      "subject": "Pisces",
+      "startsAt": "2029-04-09T08:19:20Z",
+      "endsAt": "2029-04-11T20:38:08Z",
+      "fact": "The Moon is in tropical Pisces (geocentric zodiac)."
+    },
+    {
+      "id": "moon-sign-Aries-2029-04-11T20:38:08Z",
+      "kind": "moon-sign",
+      "subject": "Aries",
+      "startsAt": "2029-04-11T20:38:08Z",
+      "endsAt": "2029-04-14T09:18:04Z",
+      "fact": "The Moon is in tropical Aries (geocentric zodiac)."
+    },
+    {
+      "id": "moon-phase-new Moon-2029-04-13T01:49:47Z",
+      "kind": "moon-phase",
+      "subject": "new Moon",
+      "startsAt": "2029-04-13T01:49:47Z",
+      "endsAt": "2029-04-14T17:28:06Z",
+      "fact": "The Moon is near its new Moon phase (within 9 degrees of the phase angle)."
+    },
+    {
+      "id": "planet-sign-Venus-2029-04-14T05:06:22Z",
+      "kind": "planet-sign",
+      "subject": "Venus",
+      "startsAt": "2029-04-14T05:06:22Z",
+      "endsAt": "2029-05-01T00:00:00Z",
+      "fact": "Venus has been in tropical Taurus since 2029-04-14 (geocentric zodiac).",
+      "sign": "Taurus"
+    },
+    {
+      "id": "moon-sign-Taurus-2029-04-14T09:18:04Z",
+      "kind": "moon-sign",
+      "subject": "Taurus",
+      "startsAt": "2029-04-14T09:18:04Z",
+      "endsAt": "2029-04-16T21:28:20Z",
+      "fact": "The Moon is in tropical Taurus (geocentric zodiac)."
+    },
+    {
+      "id": "moon-sign-Gemini-2029-04-16T21:28:20Z",
+      "kind": "moon-sign",
+      "subject": "Gemini",
+      "startsAt": "2029-04-16T21:28:20Z",
+      "endsAt": "2029-04-19T08:12:12Z",
+      "fact": "The Moon is in tropical Gemini (geocentric zodiac)."
+    },
+    {
+      "id": "moon-sign-Cancer-2029-04-19T08:12:12Z",
+      "kind": "moon-sign",
+      "subject": "Cancer",
+      "startsAt": "2029-04-19T08:12:12Z",
+      "endsAt": "2029-04-21T16:14:30Z",
+      "fact": "The Moon is in tropical Cancer (geocentric zodiac)."
+    },
+    {
+      "id": "planet-sign-Sun-2029-04-19T18:55:43Z",
+      "kind": "planet-sign",
+      "subject": "Sun",
+      "startsAt": "2029-04-19T18:55:43Z",
+      "endsAt": "2029-05-01T00:00:00Z",
+      "fact": "Sun has been in tropical Taurus since 2029-04-19 (geocentric zodiac).",
+      "sign": "Taurus"
+    },
+    {
+      "id": "moon-phase-first-quarter Moon-2029-04-21T02:07:24Z",
+      "kind": "moon-phase",
+      "subject": "first-quarter Moon",
+      "startsAt": "2029-04-21T02:07:24Z",
+      "endsAt": "2029-04-22T13:07:48Z",
+      "fact": "The Moon is near its first-quarter Moon phase (within 9 degrees of the phase angle)."
+    },
+    {
+      "id": "moon-sign-Leo-2029-04-21T16:14:30Z",
+      "kind": "moon-sign",
+      "subject": "Leo",
+      "startsAt": "2029-04-21T16:14:30Z",
+      "endsAt": "2029-04-23T20:42:50Z",
+      "fact": "The Moon is in tropical Leo (geocentric zodiac)."
+    },
+    {
+      "id": "moon-sign-Virgo-2029-04-23T20:42:50Z",
+      "kind": "moon-sign",
+      "subject": "Virgo",
+      "startsAt": "2029-04-23T20:42:50Z",
+      "endsAt": "2029-04-25T21:55:01Z",
+      "fact": "The Moon is in tropical Virgo (geocentric zodiac)."
+    },
+    {
+      "id": "moon-sign-Libra-2029-04-25T21:55:01Z",
+      "kind": "moon-sign",
+      "subject": "Libra",
+      "startsAt": "2029-04-25T21:55:01Z",
+      "endsAt": "2029-04-27T21:19:52Z",
+      "fact": "The Moon is in tropical Libra (geocentric zodiac)."
+    },
+    {
+      "id": "moon-phase-full Moon-2029-04-27T19:28:11Z",
+      "kind": "moon-phase",
+      "subject": "full Moon",
+      "startsAt": "2029-04-27T19:28:11Z",
+      "endsAt": "2029-04-29T01:51:36Z",
+      "fact": "The Moon is near its full Moon phase (within 9 degrees of the phase angle)."
+    },
+    {
+      "id": "moon-sign-Scorpio-2029-04-27T21:19:52Z",
+      "kind": "moon-sign",
+      "subject": "Scorpio",
+      "startsAt": "2029-04-27T21:19:52Z",
+      "endsAt": "2029-04-29T21:02:54Z",
+      "fact": "The Moon is in tropical Scorpio (geocentric zodiac)."
+    },
+    {
+      "id": "moon-sign-Sagittarius-2029-04-29T21:02:54Z",
+      "kind": "moon-sign",
+      "subject": "Sagittarius",
+      "startsAt": "2029-04-29T21:02:54Z",
+      "endsAt": "2029-05-01T00:00:00Z",
+      "fact": "The Moon is in tropical Sagittarius (geocentric zodiac)."
+    }
+  ]
+}
